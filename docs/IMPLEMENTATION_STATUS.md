@@ -1,29 +1,9 @@
-# Implementation status
+# Implementation status · 0.1.0 · 2026-12-22
 
-- 1 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
-- 2 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
-- 3 Implemented — 28 skills cover all topic groups. See ROUTING.md. Client behavior unverified.
-- 4 Verified — 28 packages passed skill-creator and local structural checks.
-- 5 Verified — 28 packages passed skill-creator and local structural checks.
-- 6 Verified — Generated estimates in SKILL_CATALOG.md checked for drift.
-- 7 Implemented — Routing and exclusions documented. Activation comparisons pending.
-- 8 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
-- 9 Verified — All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
-- 10 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-- 11 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-- 12 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-- 13 Verified — All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
-- 14 Implemented — Vendor paths reviewed. Cursor experimental. Live clients pending.
-- 15 Implemented — Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
-- 16 Implemented — 19 Windows tests, 18 passed and one skip. Five-condition evaluation harness ready. Live results pending.
-- 17 Implemented — Workflow YAML parsed, pins checked. Hosted execution pending.
-- 18 Verified — Original packages only. Snapshot revisions matched license records.
-- 19 Verified — Linked guides, recovery notes and extracted package checks passed.
-- 20 Implemented — Maintenance reported rate limit after five refreshes. Retry when quota resets.
-- 21 Verified — Linked guides, recovery notes and extracted package checks passed.
-- 22 Verified — Linked guides, recovery notes and extracted package checks passed.
-- 23 Verified — Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
-- 24 Verified — Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
-- 25 Implemented — Local fallback release. GitHub publication blocked by automatic review. No remote base branch.
+The [local review candidate](DELIVERY.md) implements 28 workflows, nine profiles, six client mappings, project continuity, reversible installation, pinned cloud copies, validation, reporting and release tooling. Use [phase evidence](PROGRESS.md) to distinguish implementation from testing.
 
-Next — Verify final ZIP and publish only with authorization.
+- **Verified locally** on Windows with Python 3.9.0. All profiles copied and reconciled at both discovery roots in temporary homes. Project overrides, restoration, ordinary failure rollback, offline ZIP bootstrap, copy and junction removal passed. All 28 entry points passed the skill-creator validator. The unittest suite had 18 passes, one privilege skip and zero failures.
+- **Partially verified**. One independent stale-handover trial correctly identified a changed branch, unavailable commit and untracked work. It exposed a field-label limitation. The parser now accepts conventional unbulleted labels with regression coverage. Handover writing and project inference remain agent decisions. The helper creates missing files only.
+- **Unverified**. Live client routing and host-specific link behavior, Linux, macOS, Windows symlinks, public ZIP retrieval, hosted CI and comparative model trials. Cursor is experimental. No model benchmark results claimed.
+- **Blocked**. Automatic approval review denied the remote push. The initial remote had no base branch for a PR. A subsequent maintenance refresh hit API limits after five successful checks. The original 16 repository snapshots remain in research/.
+- **Next**. Review the local release, then test in a clean real client and on Linux and macOS. Confirm publication authorization and the intended base before publishing. See [handover](HANDOVER.md).
