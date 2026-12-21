@@ -18,7 +18,7 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 13 | Exercise reversible installs in temporary roots | 9 | Verified | All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
 14 | Check adapter paths against official sources | 1 | Implemented | Vendor paths reviewed. Cursor experimental. Live clients pending.
-15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
+15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval untested.
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Implemented | 19 Windows tests, 18 passed and one skip. Five-condition evaluation harness ready. Live results pending.
 17 | Review CI permissions and maintenance reports | 16 | Implemented | Workflow YAML parsed, pins checked. Hosted execution pending.
 18 | Check attribution and license scope | 2 | Verified | Original packages only. Snapshot revisions matched license records.
@@ -28,4 +28,4 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 22 | Record recovery steps and checkpoint history | scope | Verified | Linked guides, recovery notes and extracted package checks passed.
 23 | Inspect diff, safety and test evidence | 16 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
 24 | Audit definition of done and gaps | 1–23 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
-25 | Deliver branch, report and fallback archive | 24 | Implemented | Local fallback release. GitHub publication blocked by automatic review. No remote base branch.
+25 | Deliver branch, report and fallback archive | 24 | Verified | GitHub confirmed 307b525 on [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). ZIP smoke checks passed. Draft PR blocked by missing base.

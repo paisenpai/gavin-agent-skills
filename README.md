@@ -6,7 +6,7 @@
 
 ## Quick start
 
-Extract the reviewed release ZIP or clone [the repository](https://github.com/paisenpai/gavin-agent-skills) once publication is available. Open a terminal in the extracted directory. Use Python 3.9+ with the standard library. On macOS or Linux use python3 if needed. Git is required for history checks and packaging.
+Extract the reviewed release ZIP or clone [the repository](https://github.com/paisenpai/gavin-agent-skills). Open a terminal in the extracted directory. Use Python 3.9+ with the standard library. On macOS or Linux use python3 if needed. Git is required for history checks and packaging.
 
 ```sh
 python scripts/install.py --agent codex --profile standard --global --dry-run

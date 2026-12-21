@@ -1,6 +1,6 @@
 # Gavin Agent Skills · 0.1.0 review candidate
 
-[Target repository](https://github.com/paisenpai/gavin-agent-skills) · Local branch `codex/skills-foundation`. No published branch or PR. Automatic approval review rejected the push. Release files are built under dist/ and excluded from Git. The ZIP contains the tracked source snapshot, including the full brief and review notes. Git history remains in the local repository.
+[Repository](https://github.com/paisenpai/gavin-agent-skills) · Published branch [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). GitHub made the first branch the default. A draft PR needs a separate base branch. Release files are built under dist/ and excluded from Git. The ZIP contains a tracked source snapshot. Git history is available in the repository.
 
 ## Review scope
 

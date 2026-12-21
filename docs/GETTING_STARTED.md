@@ -12,7 +12,7 @@ python scripts/install.py --profile standard
 python scripts/doctor.py
 ```
 
-The first command previews changes. If it reports a conflict, read [recovery instructions](INSTALLATION.md) before installing. The second copies the workflows into your home folder. The third checks those copies. Choose student instead of standard for coaching and lower estimated discovery cost. For Claude Code add --agent claude-code to every command. You can also ask an agent on a fresh machine once the repository is published.
+The first command previews changes. If it reports a conflict, read [recovery instructions](INSTALLATION.md) before installing. The second copies the workflows into your home folder. The third checks those copies. Choose student instead of standard for coaching and lower estimated discovery cost. For Claude Code add --agent claude-code to every command. You can also ask an agent on a fresh machine.
 
 > Install my personal development skills from https://github.com/paisenpai/gavin-agent-skills using the standard profile. Install them globally for compatible coding agents on this machine. Preserve existing user skills and verify that the installation is discoverable.
 
