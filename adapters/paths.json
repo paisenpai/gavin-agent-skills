@@ -1,5 +1,6 @@
 {
   "codex": ".agents/skills",
+  "antigravity": ".agents/skills",
   "claude-code": ".claude/skills",
   "gemini-cli": ".agents/skills",
   "copilot": ".agents/skills",

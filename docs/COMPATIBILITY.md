@@ -1,13 +1,14 @@
 # Discovery matrix · checked 2026-12-22
 
-Each path is relative to the user's home or to the project root. Install a directory per skill containing SKILL.md with name and description. Match on description, then load the body and only linked resources needed. The local installer checks files. Host activation, symlink traversal, script tools, account settings and remote availability still require a live smoke test.
+Each path is relative to the user's home or to the project root. Install a directory per skill containing SKILL.md with name and description. Match on description, then load the body and only linked resources needed. The local installer checks files. Codex discovery and selected automatic routes were exercised on Windows. The VS Code Copilot SDK also enumerated the Standard profile. Other clients and hosted environments still need live checks.
 
 Agent | Path for both scopes | Activation and constraints | Evidence
 ---|---|---|---
-[Codex CLI, IDE and desktop](https://developers.openai.com/codex/skills/) | .agents/skills | Automatic or `$` in CLI and IDE. Current ChatGPT desktop documentation uses `@`. Symlinks documented for Codex. | Supported by official documentation
+[Codex CLI, IDE and desktop](https://developers.openai.com/codex/skills/) | .agents/skills | Automatic or `$` in CLI and IDE. Current ChatGPT desktop documentation uses `@`. Symlinks documented for Codex. | Verified through execution in local CLI and app server. IDE and desktop UI untested.
 [Claude Code](https://code.claude.com/docs/en/skills) | .claude/skills | Automatic or /name. Managed policy can limit discovery. Personal files stay local. | Supported by official documentation
 [Gemini CLI](https://geminicli.com/docs/cli/skills/) | .agents/skills | Alias takes precedence over .gemini at same scope. Check /skills list and allow activation when prompted. | Supported by official documentation
-[GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | .agents/skills | Match by task on supported surfaces. Check client support. Actions runners need their own checkout. | Supported by official documentation
+[GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | .agents/skills | Match by task on supported surfaces. Check client support. Actions runners need their own checkout. | Verified through execution for discovery in the local VS Code SDK. UI and activation untested.
+[Antigravity](https://antigravity.google/docs/customization-discovery/?tab=cli) | .agents/skills | Higher-priority .gemini/config/skills can shadow the shared global folder. | Supported by official documentation. CLI setup incomplete.
 [Cursor](https://cursor.com/docs/context/skills) | .agents/skills | Check slash menu locally. Vendor page redirects to Agents Window. Recheck installed version before use. | Experimental
 [OpenCode](https://opencode.ai/docs/skills/) | .agents/skills | Compatibility directory. Ask to load skill by name with skill tool. Permissions and compatibility settings can restrict it. | Supported by official documentation
 

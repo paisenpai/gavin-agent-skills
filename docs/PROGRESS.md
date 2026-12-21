@@ -10,16 +10,16 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 4 | Establish canonical package layout | scope | Verified | 28 packages passed skill-creator and local structural checks.
 5 | Validate names, descriptions and resources | 4 | Verified | 28 packages passed skill-creator and local structural checks.
 6 | Report discovery, activation and memory estimates | 5 | Verified | Generated estimates in SKILL_CATALOG.md checked for drift.
-7 | Check trigger boundaries and combinations | 5 | Implemented | Routing and exclusions documented. Activation comparisons pending.
-8 | Resolve nine profiles and overrides | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
+7 | Check trigger boundaries and combinations | 5 | Implemented | Routing and exclusions documented. Five Codex skill selections and one negative case observed. Controlled comparisons pending.
+8 | Resolve nine profiles and overrides | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Standard to Student and back passed with --sync in temporary homes.
 9 | Track shared roots and owned files | 8 | Verified | All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
 10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 13 | Exercise reversible installs in temporary roots | 9 | Verified | All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
-14 | Check adapter paths against official sources | 1 | Implemented | Vendor paths reviewed. Cursor experimental. Live clients pending.
+14 | Check adapter paths against official sources | 1 | Implemented | Codex and Copilot SDK discovery verified. Other clients pending. Cursor experimental.
 15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval untested.
-16 | Run tests and provide comparable evaluation tasks | 5,13 | Implemented | 19 Windows tests, 18 passed and one skip. Five-condition evaluation harness ready. Live results pending.
+16 | Run tests and provide comparable evaluation tasks | 5,13 | Implemented | 23 Windows tests, 22 passed and one skip. Five-condition evaluation harness ready. Live results pending.
 17 | Review CI permissions and maintenance reports | 16 | Implemented | Workflow YAML parsed, pins checked. Hosted execution pending.
 18 | Check attribution and license scope | 2 | Verified | Original packages only. Snapshot revisions matched license records.
 19 | Validate links, quick start and catalog | 8,13 | Verified | Linked guides, recovery notes and extracted package checks passed.
@@ -28,4 +28,4 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 22 | Record recovery steps and checkpoint history | scope | Verified | Linked guides, recovery notes and extracted package checks passed.
 23 | Inspect diff, safety and test evidence | 16 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
 24 | Audit definition of done and gaps | 1–23 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
-25 | Deliver branch, report and fallback archive | 24 | Verified | GitHub confirmed 307b525 on [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). ZIP smoke checks passed. Draft PR blocked by missing base.
+25 | Deliver branch, report and fallback archive | 24 | Verified | GitHub confirmed 307b525 on [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). ZIP smoke checks passed. Main was subsequently created at c3c7150. No source difference at that point.

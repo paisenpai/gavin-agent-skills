@@ -24,6 +24,21 @@ python scripts/install.py --profile minimal --sync --dry-run
 
 Remove --dry-run to apply. This affects all agents sharing that path. Unmanaged entries stay in place. [Custom profile instructions](../CONTRIBUTING.md).
 
+### Switch profiles and verify
+
+In a temporary home or after reviewing the preview, use the same agent and scope for every command. The first command previews the entire change. Omit any managed custom additions only if you intend to remove them.
+
+```sh
+python scripts/install.py --agent all --global --profile student --sync --dry-run
+python scripts/install.py --agent all --global --profile student --sync
+python scripts/doctor.py --agent all --global --profile student --exact
+python scripts/install.py --agent all --global --profile standard --sync
+python scripts/doctor.py --agent all --global --profile standard --exact
+python scripts/check_codex.py --profile standard
+```
+
+The exact check rejects stale managed entries but ignores personal skills. The Codex check needs Git and a compatible Codex CLI on PATH. It asks the local app server to enumerate skills in two temporary Git projects. It checks enabled status, user scope, path and uniqueness without requesting a model turn. Client startup may still refresh remote plugin metadata.
+
 ## Copies, links and pins
 
 - For stable copies, keep a reviewed release in its own folder. Run update.py there to synchronize the original selection. Rerun install with the profile to include newly added skills. An update uses the source of the command and can replace a previous pin. Repeat bootstrap for locked cloud copies.

@@ -64,10 +64,55 @@ class InstallTests(unittest.TestCase):
         with patch.object(Path, "home", return_value=self.home), redirect_stdout(io.StringIO()):
             install.main(argv=["--global", "--agent", "all", "--profile", "standard"])
             install.main("doctor", ["--agent", "all"])
-        self.assertEqual(len(list(self.home.glob("*/.gavin-managed.json"))), 2)
+        self.assertEqual(len(list(self.home.glob("**/.gavin-managed.json"))), 2)
         self.assertEqual(len(list(self.root.iterdir())), len(library.profile("standard")))
         self.cli("--profile", "minimal", "--sync", "--exclude", "tool-efficiency")
         self.assertEqual(len(list(self.root.iterdir())), len(library.profile("minimal")) - 1)
+
+    def test_profile_roundtrip(self):
+        roots = [self.home / name for name in set(library.PATHS.values())]
+        for root in roots:
+            (root / "personal").mkdir(parents=True)
+            (root / "personal/SKILL.md").write_bytes(b"untouched")
+            (root.parent / "config.json").write_bytes(b'{"mine":true}')
+        with patch.object(Path, "home", return_value=self.home), redirect_stdout(io.StringIO()):
+            for name in ("standard", "student", "standard"):
+                install.main(argv=["--agent", "all", "--global", "--profile", name, "--sync"])
+                install.main("doctor", ["--agent", "all", "--profile", name, "--exact"])
+                for root in roots:
+                    self.assertEqual({p.name for p in root.iterdir()}, library.profile(name) | {"personal"})
+                    self.assertEqual((root / "personal/SKILL.md").read_bytes(), b"untouched")
+                    self.assertEqual((root.parent / "config.json").read_bytes(), b'{"mine":true}')
+
+    def test_stale_profile_detected(self):
+        self.cli("--profile", "standard")
+        self.cli("--profile", "student")
+        with self.assertRaises(SystemExit):
+            self.cli("--profile", "student", "--exact", action="doctor")
+        self.assertTrue(self.skill.exists())
+        self.cli("--profile", "student", "--sync")
+        self.cli("--profile", "student", "--exact", action="doctor")
+        self.assertFalse(self.skill.exists())
+
+    def test_antigravity_project(self):
+        self.cli("--agent", "antigravity", *self.one)
+        self.assertTrue((self.skill / "SKILL.md").is_file())
+        self.assertFalse((self.home / ".gemini").exists())
+
+    def test_link_propagation(self):
+        source = self.home / "checkout"
+        package = source / "backend"
+        package.mkdir(parents=True)
+        entry = package / "SKILL.md"
+        entry.write_text("before")
+        with patch.object(install, "SKILLS", source):
+            self.cli(*self.one, "--mode", "junction" if os.name == "nt" else "link")
+            self.assertEqual((self.skill / "SKILL.md").read_text(), "before")
+            entry.write_text("after")
+            self.assertEqual((self.skill / "SKILL.md").read_text(), "after")
+            self.cli(action="doctor")
+            self.cli(action="uninstall")
+            self.assertEqual(entry.read_text(), "after")
 
     def test_rollback_across_roots(self):
         self.cli(*self.one)

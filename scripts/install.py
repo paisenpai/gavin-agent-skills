@@ -79,6 +79,13 @@ def manage(root, args, selected, undo, temps):
     for key in records:
         slug(key)
     action = args.action
+    if action == "doctor" and args.exact:
+        if selected is None:
+            raise ValueError("--exact needs a profile or explicit skills")
+        missing = selected - set(records)
+        extra = set(records) - selected
+        if missing or extra:
+            raise ValueError(f"{root}: missing {sorted(missing)}, extra managed skills {sorted(extra)}")
     names = set(records) if selected is None else selected
     if action == "install" and args.sync:
         names = names | set(records)
@@ -187,6 +194,8 @@ def main(action="install", argv=None):
     parser.add_argument("--backup", action="store_true")
     parser.add_argument("--sync", action="store_true", help="remove managed skills outside profile")
     parser.add_argument("--list", action="store_true")
+    if action == "doctor":
+        parser.add_argument("--exact", action="store_true", help="also reject extra managed skills")
     try:
         run(parser.parse_args(argv))
     except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError) as exc:

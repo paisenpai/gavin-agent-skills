@@ -8,7 +8,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from library import ROOT, VERSION, profile
+from library import PATHS, ROOT, VERSION, profile
 
 
 def exercise(archive, digest, base):
@@ -36,12 +36,12 @@ def exercise(archive, digest, base):
         run("scripts/install.py", "--profile", path.stem, "--global", "--agent", "all", "--sync")
         run("scripts/doctor.py", "--agent", "all")
         expected = profile(path.stem)
-        for folder in (".agents", ".claude"):
-            assert {p.name for p in (home / folder / "skills").iterdir()} == expected
+        for folder in set(PATHS.values()):
+            assert {p.name for p in (home / folder).iterdir()} == expected
         print(path.stem, len(expected))
     run("scripts/update.py", "--agent", "all")
     run("scripts/uninstall.py", "--agent", "all")
-    assert not list(home.glob("*/skills/*"))
+    assert not list(home.glob("**/skills/*"))
     run("skills/project-init/scripts/initialize.py", project, "--mode", "standard")
     lock = project / "skills.lock.json"
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT).decode().strip()

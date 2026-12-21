@@ -10,6 +10,6 @@ Update only affected progress entries and the next step in the current handover.
 
 > Parser accepts empty input on feature/import. Targeted parser tests passed on the working tree. Integration suite pending because fixtures are absent. Restore fixtures and run the import suite next.
 
-Include the date, verified revision if known, uncommitted work and any failed approach worth avoiding. Link significant decisions to their permanent record. Avoid storing credentials, raw logs or conversations.
+Include date, uncommitted work and failed approaches. Preserve the project format. For new notes use separate lines `- Branch: NAME` and `- Last verified implementation commit: SHA` with `unknown` for unverified fields. Link significant decisions to their permanent record. Avoid storing credentials, raw logs or conversations.
 
 Check the note against status and test output. Report its location and any persistence risk. Commit or synchronize only under explicit authorization for this project, isolating the intended changes. Skip routine checkpoint overhead for trivial edits.

@@ -36,10 +36,10 @@ Agent flag | Discovery under home or project | Status
 ---|---|---
 codex | .agents/skills | Documented for CLI, IDE and desktop family
 claude-code | .claude/skills | Documented
-gemini-cli, copilot, opencode | .agents/skills | Documented compatibility directories
+gemini-cli, copilot, opencode, antigravity | .agents/skills | Documented compatibility directories
 cursor | .agents/skills | Experimental
 
-Windows copies and junctions were exercised in temporary roots. Linux, macOS, symlinks, actual client activation and hosted sessions await live verification. See [evidence and limitations](docs/COMPATIBILITY.md). For a new machine reinstall from the same reviewed revision. For a different agent reuse the path or install its adapter and open the same project revision. Keep credentials and client permissions separate.
+Windows copies and junctions were exercised in temporary roots. The local Codex and Copilot runtimes enumerated all 18 Standard skills. Codex selected five sampled workflows. Linux, macOS, symlinks and hosted sessions await live verification. See [evidence and limitations](docs/COMPATIBILITY.md). For a new machine reinstall from the same reviewed revision. For a different agent reuse the path or install its adapter and open the same project revision. Keep credentials and client permissions separate.
 
 ## Maintain an installation
 

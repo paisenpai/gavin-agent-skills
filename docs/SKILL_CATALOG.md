@@ -6,26 +6,26 @@ Estimates round each UTF-8 component up at four bytes per token. No model tokeni
 
 Profile | Skills | Discovery | All bodies | Mean body | Total entry points
 ---|---:|---:|---:|---:|---:
-backend | 14 | 806 | 4718 | 337 | 5524
-cloud | 14 | 824 | 4745 | 339 | 5569
-comprehensive | 28 | 1617 | 9513 | 340 | 11130
-devops | 16 | 933 | 5519 | 345 | 6452
-frontend | 12 | 688 | 3968 | 331 | 4656
-full-stack | 23 | 1323 | 7844 | 341 | 9167
-minimal | 8 | 463 | 2591 | 324 | 3054
-standard | 18 | 1034 | 6019 | 334 | 7053
-student | 14 | 815 | 4640 | 331 | 5455
+backend | 14 | 806 | 4800 | 343 | 5606
+cloud | 14 | 824 | 4827 | 345 | 5651
+comprehensive | 28 | 1617 | 9595 | 343 | 11212
+devops | 16 | 933 | 5601 | 350 | 6534
+frontend | 12 | 688 | 4050 | 338 | 4738
+full-stack | 23 | 1323 | 7926 | 345 | 9249
+minimal | 8 | 463 | 2652 | 332 | 3115
+standard | 18 | 1034 | 6101 | 339 | 7135
+student | 14 | 815 | 4722 | 337 | 5537
 
 ## Inventory by descending body size
 
 Skill | Purpose and trigger | Discovery | Body | Profiles
 ---|---|---:|---:|---
+[session-handover](../skills/session-handover/SKILL.md) | Handover, end session, save session, save development progress or prepare for another agent. Produce a durable project recovery note. Use checkpoint for brief mid-task saves. | 55 | 414 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [cicd](../skills/cicd/SKILL.md) | Create or improve CI pipelines, release automation and deployment gates in GitHub Actions, GitLab CI or equivalent systems. Use for automated delivery changes. Skip one-off local checks. | 55 | 407 | comprehensive, devops, full-stack
 [ai-integration](../skills/ai-integration/SKILL.md) | Design and evaluate model-backed features, structured generation, retrieval and tool orchestration. Use when software calls models or acts on their outputs. Skip ordinary coding assistance. | 58 | 402 | comprehensive
+[project-init](../skills/project-init/SKILL.md) | Initialize project, initialize this project, set up project knowledge or agent memory, initialize development workflow, or onboard this repository. Use for persistent project instructions and a first checkpoint. | 63 | 395 | backend, cloud, comprehensive, devops, frontend, full-stack, standard, student
 [cloud-engineering](../skills/cloud-engineering/SKILL.md) | Compare hosting costs, design cloud deployments or move a workload between providers. Use for capacity, availability and budget decisions. Skip routine edits to existing infrastructure definitions. | 61 | 385 | cloud, comprehensive, devops, full-stack, student
-[session-handover](../skills/session-handover/SKILL.md) | Handover, end session, save session, save development progress or prepare for another agent. Produce a durable project recovery note. Use checkpoint for brief mid-task saves. | 55 | 382 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [compliance-review](../skills/compliance-review/SKILL.md) | Assess defensive controls, privacy, licensing and compliance readiness against a defined scope. Use for control reviews and evidence collection. Exclude certification and definitive legal judgments. | 61 | 374 | backend, cloud, comprehensive, devops, full-stack
-[project-init](../skills/project-init/SKILL.md) | Initialize project, initialize this project, set up project knowledge or agent memory, initialize development workflow, or onboard this repository. Use for persistent project instructions and a first checkpoint. | 63 | 374 | backend, cloud, comprehensive, devops, frontend, full-stack, standard, student
 [git-workflow](../skills/git-workflow/SKILL.md) | Prepare branches, atomic commits, conflict resolutions, pull requests, releases or safe rollback. Use for requested Git operations and recovery beyond routine status checks. | 54 | 367 | comprehensive, devops, full-stack, standard, student
 [session-resume](../skills/session-resume/SKILL.md) | Resume project, continue development, pick up where we left off, recover project context or continue after interruption. Use for restoring project state across sessions, not continuing a sentence. | 60 | 367 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [frontend](../skills/frontend/SKILL.md) | Build or revise interfaces, forms, responsive layouts and component behavior. Use for visual, accessibility and browser interaction work. Skip API-only changes. | 50 | 362 | comprehensive, frontend, full-stack, standard
@@ -44,9 +44,9 @@ Skill | Purpose and trigger | Discovery | Body | Profiles
 [quality-assurance](../skills/quality-assurance/SKILL.md) | Plan risk-based verification, add regression coverage, investigate flaky checks or validate a release against acceptance criteria. Skip formal test planning for incidental text edits. | 58 | 307 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [implementation-planning](../skills/implementation-planning/SKILL.md) | Convert ambiguous features, PRDs or multi-step changes into testable delivery plans. Use for scope, sequencing, estimates or feasibility questions. Skip isolated edits with an obvious check. | 61 | 305 | comprehensive, full-stack, standard, student
 [student-workflow](../skills/student-workflow/SKILL.md) | Guide a learning task, limited usage budget or overwhelming development goal through small reproducible steps. Use for explicit coaching or focus support. Skip unsolicited tutorials. | 57 | 302 | comprehensive, student
+[milestone-checkpoint](../skills/milestone-checkpoint/SKILL.md) | Checkpoint, save progress, record milestone, update progress or save current state during ongoing development. Use before compaction or after significant work or a blocker. Reserve session closure for handover. | 65 | 297 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [tool-efficiency](../skills/tool-efficiency/SKILL.md) | Select tools and stop redundant retries in expensive, noisy or multi-step investigations. Use to streamline commands, large outputs, repeated builds or unavailable integrations. | 56 | 291 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [skill-maintenance](../skills/skill-maintenance/SKILL.md) | Only on explicit request to maintain Gavin Agent Skills, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills. | 51 | 277 | comprehensive
-[milestone-checkpoint](../skills/milestone-checkpoint/SKILL.md) | Checkpoint, save progress, record milestone, update progress or save current state during ongoing development. Use before compaction or after significant work or a blocker. Reserve session closure for handover. | 65 | 268 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 [engineering-principles](../skills/engineering-principles/SKILL.md) | Resolve ambiguous implementation scope or conflicting constraints before changing behavior. Use for consequential trade-offs and disputed requirements, skip obvious mechanical edits. | 59 | 266 | backend, cloud, comprehensive, devops, frontend, full-stack, minimal, standard, student
 
 ## Illustrative incremental loads

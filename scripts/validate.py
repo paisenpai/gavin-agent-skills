@@ -84,8 +84,9 @@ def catalog():
 
 
 def audit():
-    require(set(PATHS) == set("codex claude-code gemini-cli copilot cursor opencode".split()), "Adapters")
-    require(PATHS["claude-code"] == ".claude/skills" and list(PATHS.values()).count(".agents/skills") == 5,
+    require(set(PATHS) == set("codex claude-code gemini-cli copilot cursor opencode antigravity".split()), "Adapters")
+    require(PATHS["claude-code"] == ".claude/skills" and PATHS["antigravity"] == ".agents/skills"
+            and list(PATHS.values()).count(".agents/skills") == 6,
             "Unexpected discovery mapping")
     require("allow_implicit_invocation: false" in read(SKILLS / "skill-maintenance/agents/openai.yaml"),
             "Explicit maintenance policy")
