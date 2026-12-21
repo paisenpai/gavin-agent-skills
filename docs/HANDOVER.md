@@ -2,6 +2,6 @@
 
 Branch codex/skills-foundation. Run git status and git log before editing. See [checklist](PROGRESS.md) for evidence and [scope](MASTER_PROMPT.md) by phase.
 
-Latest checkpoint — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
+Latest checkpoint — Local fallback release. GitHub publication blocked by automatic review. No remote base branch.
 
-Next — Build and exercise ZIP in temporary roots.
+Next — Verify final ZIP and publish only with authorization.

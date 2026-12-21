@@ -2,25 +2,28 @@
 
 - 1 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
 - 2 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
-- 3 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-- 4 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-- 5 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-- 6 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
-- 7 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
+- 3 Implemented — 28 skills cover all topic groups. See ROUTING.md. Client behavior unverified.
+- 4 Verified — 28 packages passed skill-creator and local structural checks.
+- 5 Verified — 28 packages passed skill-creator and local structural checks.
+- 6 Verified — Generated estimates in SKILL_CATALOG.md checked for drift.
+- 7 Implemented — Routing and exclusions documented. Activation comparisons pending.
 - 8 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
-- 9 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
+- 9 Verified — All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
 - 10 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 - 11 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 - 12 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-- 13 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-- 14 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
+- 13 Verified — All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
+- 14 Implemented — Vendor paths reviewed. Cursor experimental. Live clients pending.
 - 15 Implemented — Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
-- 16 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
-- 17 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
-- 18 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
-- 19 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
-- 20 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
-- 21 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
-- 22 In progress — Prompt hash matched. Initial origin had no refs.
+- 16 Implemented — 19 Windows tests, 18 passed and one skip. Five-condition evaluation harness ready. Live results pending.
+- 17 Implemented — Workflow YAML parsed, pins checked. Hosted execution pending.
+- 18 Verified — Original packages only. Snapshot revisions matched license records.
+- 19 Verified — Linked guides, recovery notes and extracted package checks passed.
+- 20 Implemented — Maintenance reported rate limit after five refreshes. Retry when quota resets.
+- 21 Verified — Linked guides, recovery notes and extracted package checks passed.
+- 22 Verified — Linked guides, recovery notes and extracted package checks passed.
+- 23 Verified — Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
+- 24 Verified — Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
+- 25 Implemented — Local fallback release. GitHub publication blocked by automatic review. No remote base branch.
 
-Next — Build and exercise ZIP in temporary roots.
+Next — Verify final ZIP and publish only with authorization.
