@@ -1,0 +1,146 @@
+[
+  {
+    "repository": "anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "github_license": null,
+    "scope": "Review each skill separately. Document formats may carry additional restrictions.",
+    "redistributed": false
+  },
+  {
+    "repository": "obra/superpowers",
+    "revision": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "multica-ai/andrej-karpathy-skills",
+    "revision": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills/tree/2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "github_license": null,
+    "scope": "No repository grant confirmed.",
+    "redistributed": false
+  },
+  {
+    "repository": "mattpocock/skills",
+    "revision": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "JuliusBrussee/caveman",
+    "revision": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/JuliusBrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "github_license": "Apache-2.0",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "addyosmani/agent-skills",
+    "revision": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "Leonxlnx/taste-skill",
+    "revision": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "ComposioHQ/awesome-claude-skills",
+    "revision": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2",
+    "github_license": null,
+    "scope": "README badge refers to Apache-2.0. Catalog entries need separate review.",
+    "redistributed": false
+  },
+  {
+    "repository": "ayghri/i-have-adhd",
+    "revision": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/ayghri/i-have-adhd/tree/658a9d0ff51e087300d864d8fa3569426337f997",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "openai/skills",
+    "revision": "49f948faa9258a0c61caceaf225e179651397431",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431",
+    "github_license": null,
+    "scope": "Individual LICENSE.txt files govern each skill.",
+    "redistributed": false
+  },
+  {
+    "repository": "vercel-labs/agent-skills",
+    "revision": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "github_license": null,
+    "scope": "Review each skill before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "agentskills/agentskills",
+    "revision": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e",
+    "github_license": "Apache-2.0",
+    "scope": "Code Apache-2.0, documentation CC-BY-4.0 per README.",
+    "redistributed": false
+  },
+  {
+    "repository": "microsoft/skills",
+    "revision": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "cloudflare/skills",
+    "revision": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "github_license": "Apache-2.0",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  },
+  {
+    "repository": "github/awesome-copilot",
+    "revision": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+    "reviewed": "2026-12-22",
+    "url": "https://github.com/github/awesome-copilot/tree/ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+    "github_license": "MIT",
+    "scope": "Repository metadata only. File-level verification required before reuse.",
+    "redistributed": false
+  }
+]

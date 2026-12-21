@@ -1,6 +1,7 @@
 # Implementation status
 
-- 1 In progress — Prompt hash matched. Initial origin had no refs.
+- 1 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
+- 2 Verified — 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
 - 4 Implemented — Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 - 5 Implemented — Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 - 8 Implemented — Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
@@ -12,4 +13,4 @@
 - 21 In progress — Prompt hash matched. Initial origin had no refs.
 - 22 In progress — Prompt hash matched. Initial origin had no refs.
 
-Next — Test installer with continuity packages.
+Next — Record package verification and installer.

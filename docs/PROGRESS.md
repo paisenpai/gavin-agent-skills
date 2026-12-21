@@ -4,8 +4,8 @@ See [scope](MASTER_PROMPT.md) by phase. Remaining work for open items is the sta
 
 Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 ---|---|---|---|---
-1 | Inventory 30 sources with dated URLs | scope | In progress | Prompt hash matched. Initial origin had no refs.
-2 | Score and gate candidates with rationale | 1 | Pending | Awaiting implementation
+1 | Inventory 30 sources with dated URLs | scope | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
+2 | Score and gate candidates with rationale | 1 | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
 3 | Map 24 topics to tested skill packages | 1 | Pending | Awaiting implementation
 4 | Establish canonical package layout | scope | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 5 | Validate names, descriptions and resources | 4 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
