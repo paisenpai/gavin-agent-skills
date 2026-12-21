@@ -13,9 +13,9 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 7 | Check trigger boundaries and combinations | 5 | Pending | Awaiting implementation
 8 | Resolve nine profiles and overrides | 5 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 9 | Track shared roots and owned files | 8 | Pending | Awaiting implementation
-10 | Initialize empty and existing projects | 5 | Pending | Awaiting implementation
-11 | Separate stable facts from session state | 10 | Pending | Awaiting implementation
-12 | Cover stale, dirty and missing recovery states | 11 | Pending | Awaiting implementation
+10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
+11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
+12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 13 | Exercise reversible installs in temporary roots | 9 | Pending | Awaiting implementation
 14 | Check adapter paths against official sources | 1 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 15 | Verify pinned offline and remote bootstrap | 13 | Pending | Awaiting implementation
