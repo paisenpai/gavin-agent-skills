@@ -1,29 +1,31 @@
 # Execution checklist
 
-After each phase, update this checklist and [HANDOVER.md](../HANDOVER.md). Commit meaningful milestones separately.
+See [scope](MASTER_PROMPT.md) by phase. Remaining work for open items is the stated acceptance check unless qualified below.
 
-## 1. Repository setup
-
-- [x] Preserve the [original prompt](MASTER_PROMPT.md) before implementation.
-- [x] Check the working tree and remote branches for existing requirements.
-- [x] Create the persistent checklist and handover.
-
-## 2. Functional requirements
-
-- [ ] Record the missing project brief in this repository and link it from the handover.
-- [ ] Define the first end-to-end use case and its expected result. Separate optional features.
-
-## 3. Functional core
-
-- [ ] Implement the first use case and add tests for its expected result.
-- [ ] Complete remaining required behavior and cover failure cases.
-
-## 4. Verification and optional work
-
-- [ ] Run the tests and exercise the core from a clean setup. Record commands and outcomes.
-- [ ] Complete any requested optional work and rerun relevant checks.
-
-## 5. Documentation and delivery
-
-- [ ] Document setup, usage, a working example, and limitations.
-- [ ] Verify the documented steps, review Git status, and record the final state.
+Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
+---|---|---|---|---
+1 | Inventory 30 sources with dated URLs | scope | In progress | Prompt hash matched. Initial origin had no refs.
+2 | Score and gate candidates with rationale | 1 | Pending | Awaiting implementation
+3 | Map 24 topics to tested skill packages | 1 | Pending | Awaiting implementation
+4 | Establish canonical package layout | scope | Pending | Awaiting implementation
+5 | Validate names, descriptions and resources | 4 | Pending | Awaiting implementation
+6 | Report discovery, activation and memory estimates | 5 | Pending | Awaiting implementation
+7 | Check trigger boundaries and combinations | 5 | Pending | Awaiting implementation
+8 | Resolve nine profiles and overrides | 5 | Pending | Awaiting implementation
+9 | Track shared roots and owned files | 8 | Pending | Awaiting implementation
+10 | Initialize empty and existing projects | 5 | Pending | Awaiting implementation
+11 | Separate stable facts from session state | 10 | Pending | Awaiting implementation
+12 | Cover stale, dirty and missing recovery states | 11 | Pending | Awaiting implementation
+13 | Exercise reversible installs in temporary roots | 9 | Pending | Awaiting implementation
+14 | Check adapter paths against official sources | 1 | Pending | Awaiting implementation
+15 | Verify pinned offline and remote bootstrap | 13 | Pending | Awaiting implementation
+16 | Run tests and provide comparable evaluation tasks | 5,13 | Pending | Awaiting implementation
+17 | Review CI permissions and maintenance reports | 16 | Pending | Awaiting implementation
+18 | Check attribution and license scope | 2 | Pending | Awaiting implementation
+19 | Validate links, quick start and catalog | 8,13 | Pending | Awaiting implementation
+20 | Provide explicit maintenance workflow | 2 | Pending | Awaiting implementation
+21 | Reconcile independent workstreams | scope | In progress | Prompt hash matched. Initial origin had no refs.
+22 | Record recovery steps and checkpoint history | scope | In progress | Prompt hash matched. Initial origin had no refs.
+23 | Inspect diff, safety and test evidence | 16 | Pending | Awaiting implementation
+24 | Audit definition of done and gaps | 1–23 | Pending | Awaiting implementation
+25 | Deliver branch, report and fallback archive | 24 | Pending | Awaiting implementation
