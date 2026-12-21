@@ -9,9 +9,9 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 3 | Map 24 topics to tested skill packages | 1 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 4 | Establish canonical package layout | scope | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 5 | Validate names, descriptions and resources | 4 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-6 | Report discovery, activation and memory estimates | 5 | Pending | Awaiting implementation
-7 | Check trigger boundaries and combinations | 5 | Pending | Awaiting implementation
-8 | Resolve nine profiles and overrides | 5 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
+6 | Report discovery, activation and memory estimates | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
+7 | Check trigger boundaries and combinations | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
+8 | Resolve nine profiles and overrides | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
 9 | Track shared roots and owned files | 8 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
@@ -21,7 +21,7 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Pending | Awaiting implementation
 17 | Review CI permissions and maintenance reports | 16 | Pending | Awaiting implementation
-18 | Check attribution and license scope | 2 | Pending | Awaiting implementation
+18 | Check attribution and license scope | 2 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
 19 | Validate links, quick start and catalog | 8,13 | Pending | Awaiting implementation
 20 | Provide explicit maintenance workflow | 2 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 21 | Reconcile independent workstreams | scope | In progress | Prompt hash matched. Initial origin had no refs.
