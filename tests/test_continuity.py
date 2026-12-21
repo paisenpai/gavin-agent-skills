@@ -91,3 +91,6 @@ class Continuity(unittest.TestCase):
         for signal in ["Branch changed", "Commit unavailable", "Uncommitted changes"]:
             self.assertIn(signal, result)
         self.assertEqual((self.root / ".env").read_text(), secret)
+        self.note.write_text("Branch: topic\nImplementation commit: " + "1" * 40)
+        self.assertIn("Commit unavailable", check())
+        self.assertIn("Branch changed", check())

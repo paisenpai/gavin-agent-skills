@@ -30,15 +30,16 @@ def inspect(root):
     note = path.read_text(encoding="utf-8")
 
     def field(key):
-        match = re.search(r"^-[ \t]+" + key + r":[ \t]*(\S+)[ \t]*$", note, re.MULTILINE)
-        return match.group(1).strip(chr(96)) if match else "unknown"
+        matches = re.findall(r"^(?:[-*][ \t]+)?" + key + r":[ \t]*(\S+)[ \t]*$",
+                             note, re.MULTILINE | re.IGNORECASE)
+        return matches[0].strip(chr(96)) if len(matches) == 1 else "unknown"
 
     branch = field("Branch")
     if branch == "unknown":
         yield "Branch unverified"
     elif git("symbolic-ref", "--short", "HEAD").stdout.strip() != branch:
         yield "Branch changed or detached"
-    rev = field("Last verified implementation commit")
+    rev = field("(?:Last verified )?implementation commit")
     if not re.fullmatch(r"[a-fA-F0-9]{7,64}", rev):
         yield "Commit unverified"
         return

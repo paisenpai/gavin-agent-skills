@@ -18,7 +18,7 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 13 | Exercise reversible installs in temporary roots | 9 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 14 | Check adapter paths against official sources | 1 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
-15 | Verify pinned offline and remote bootstrap | 13 | Pending | Awaiting implementation
+15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Pending | Awaiting implementation
 17 | Review CI permissions and maintenance reports | 16 | Pending | Awaiting implementation
 18 | Check attribution and license scope | 2 | Pending | Awaiting implementation
