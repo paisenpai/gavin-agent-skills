@@ -1,0 +1,9 @@
+{
+  "extends": "standard",
+  "skills": [
+    "cloud-engineering",
+    "cicd",
+    "compliance-review",
+    "student-workflow"
+  ]
+}
