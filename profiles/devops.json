@@ -1,0 +1,7 @@
+{
+  "extends": "cloud",
+  "skills": [
+    "cicd",
+    "git-workflow"
+  ]
+}

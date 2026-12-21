@@ -1,0 +1,15 @@
+{
+  "extends": "minimal",
+  "skills": [
+    "project-init",
+    "implementation-planning",
+    "agentic-development",
+    "software-development",
+    "git-workflow",
+    "code-review",
+    "documentation",
+    "frontend",
+    "backend",
+    "database"
+  ]
+}

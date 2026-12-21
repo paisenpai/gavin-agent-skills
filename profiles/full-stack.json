@@ -1,0 +1,10 @@
+{
+  "extends": "standard",
+  "skills": [
+    "cicd",
+    "cloud-engineering",
+    "compliance-review",
+    "performance",
+    "architecture"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "extends": "minimal",
+  "skills": [
+    "frontend",
+    "project-init",
+    "performance",
+    "code-review"
+  ]
+}

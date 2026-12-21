@@ -1,0 +1,10 @@
+{
+  "extends": "full-stack",
+  "skills": [
+    "student-workflow",
+    "infrastructure",
+    "technical-research",
+    "ai-integration",
+    "skill-maintenance"
+  ]
+}
