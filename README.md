@@ -1,4 +1,4 @@
-# Gavin Agent Skills
+# Agent Skills
 
 28 portable workflows for software development, debugging, review and project continuity. Install a profile once per machine. Keep application decisions, verification and handovers in each project so another agent can resume without a transcript.
 
