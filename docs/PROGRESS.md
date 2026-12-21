@@ -17,14 +17,14 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 13 | Exercise reversible installs in temporary roots | 9 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-14 | Check adapter paths against official sources | 1 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
+14 | Check adapter paths against official sources | 1 | Implemented | Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Implemented | 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
 17 | Review CI permissions and maintenance reports | 16 | Implemented | 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
 18 | Check attribution and license scope | 2 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
-19 | Validate links, quick start and catalog | 8,13 | Pending | Awaiting implementation
+19 | Validate links, quick start and catalog | 8,13 | Implemented | Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 20 | Provide explicit maintenance workflow | 2 | Implemented | 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
-21 | Reconcile independent workstreams | scope | In progress | Prompt hash matched. Initial origin had no refs.
+21 | Reconcile independent workstreams | scope | Implemented | Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 22 | Record recovery steps and checkpoint history | scope | In progress | Prompt hash matched. Initial origin had no refs.
 23 | Inspect diff, safety and test evidence | 16 | Pending | Awaiting implementation
 24 | Audit definition of done and gaps | 1–23 | Pending | Awaiting implementation

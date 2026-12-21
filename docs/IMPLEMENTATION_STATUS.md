@@ -13,13 +13,14 @@
 - 11 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 - 12 Verified — Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 - 13 Implemented — 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
-- 14 Implemented — Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
+- 14 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 - 15 Implemented — Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval pending publication.
 - 16 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
 - 17 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
 - 18 Verified — python scripts/validate.py passed profile, catalog, link and provenance checks. Trigger behavior needs live evaluation.
+- 19 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 - 20 Implemented — 18 tests passed, symlink test skipped. CI YAML parsed. Maintenance refreshed 5 of 19 checks before rate limiting. Hosted CI and model benchmark pending.
-- 21 In progress — Prompt hash matched. Initial origin had no refs.
+- 21 Implemented — Client matrix, quick start, recovery and contribution guides pass internal link checks. Live discovery pending.
 - 22 In progress — Prompt hash matched. Initial origin had no refs.
 
-Next — Complete guides and run release smoke checks.
+Next — Build and exercise ZIP in temporary roots.
