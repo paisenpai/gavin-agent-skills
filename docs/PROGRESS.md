@@ -6,17 +6,17 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 ---|---|---|---|---
 1 | Inventory 30 sources with dated URLs | scope | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
 2 | Score and gate candidates with rationale | 1 | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
-3 | Map 24 topics to tested skill packages | 1 | Pending | Awaiting implementation
-4 | Establish canonical package layout | scope | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
-5 | Validate names, descriptions and resources | 4 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
+3 | Map 24 topics to tested skill packages | 1 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
+4 | Establish canonical package layout | scope | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
+5 | Validate names, descriptions and resources | 4 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 6 | Report discovery, activation and memory estimates | 5 | Pending | Awaiting implementation
 7 | Check trigger boundaries and combinations | 5 | Pending | Awaiting implementation
-8 | Resolve nine profiles and overrides | 5 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
-9 | Track shared roots and owned files | 8 | Pending | Awaiting implementation
+8 | Resolve nine profiles and overrides | 5 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
+9 | Track shared roots and owned files | 8 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
 12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-13 | Exercise reversible installs in temporary roots | 9 | Pending | Awaiting implementation
+13 | Exercise reversible installs in temporary roots | 9 | Implemented | 28 packages passed skill-creator validation. Windows suite 12 passed, one symlink privilege skip. Junctions passed.
 14 | Check adapter paths against official sources | 1 | Implemented | Core validated on systematic-debugging. Adapter paths checked against vendor docs. Full profile checks pending.
 15 | Verify pinned offline and remote bootstrap | 13 | Pending | Awaiting implementation
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Pending | Awaiting implementation
