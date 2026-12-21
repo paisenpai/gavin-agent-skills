@@ -9,4 +9,5 @@ Use original, self-contained Agent Skills with flat name and description metadat
 - Choose MIT for original content because all upstream candidates were evaluated without importing code. Retain a separate inventory and reevaluate license gates for future imports.
 - Use a reviewed SHA-256 lock and local installer for cloud copies. Branch tips and executing downloaded installers would expose future sessions to unchecked changes.
 - Keep model trials offline and manual until a comparable evaluation environment is available. Use UTF-8 bytes divided by four as an inexpensive estimate and keep it separate from model usage.
+- The runtime audit adds an opt-in exact membership check while retaining additive installs. Use the shared global Antigravity path to avoid duplicate copies. Keep the native Codex probe separate from offline validation.
 - The owner explicitly authorized publication of the development branch and a draft PR. GitHub had no existing branches. Publish only the authorized branch and leave creation of a separate review base to the owner.

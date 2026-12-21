@@ -2,11 +2,11 @@
 
 - Date: 2026-12-22
 - Branch: codex/runtime-audit
-- Last verified implementation commit: c3c7150
+- Last verified implementation commit: 0805dd2
 
 ## Current objective
 
-Finish the local runtime audit. Standard is installed as managed copies. Check the native Codex paths with python scripts/check_codex.py. Read [progress](PROGRESS.md), [status](IMPLEMENTATION_STATUS.md) and relevant [scope](MASTER_PROMPT.md) sections. Changes following the implementation checkpoint include delivery documentation.
+The [runtime audit](RUNTIME_AUDIT.md) passed the sampled local checks. Standard is installed as managed copies. Check the native Codex paths with python scripts/check_codex.py. Read [progress](PROGRESS.md), [status](IMPLEMENTATION_STATUS.md) and relevant [scope](MASTER_PROMPT.md) sections. Changes following the implementation checkpoint include delivery documentation.
 
 ## Verification
 
@@ -14,7 +14,7 @@ Run git status, git log -5 --oneline, python scripts/validate.py and python -m u
 
 ## Remaining work
 
-1. Confirm client discovery and pilot the [matched evaluations](../benchmarks/README.md) without paid calls. Check POSIX symlinks and the hosted matrix.
+1. Confirm remaining client integrations and pilot the [matched evaluations](../benchmarks/README.md) without paid calls. Check POSIX symlinks and the hosted matrix.
 2. Retry python scripts/maintenance.py when public API quota recovers. Inspect errors in dist/review.json. Retain the [original evidence](../research/research-progress.md).
 3. Main and codex/skills-foundation matched at c3c7150 when main became the default. Keep audit changes local until authorized for publication.
 

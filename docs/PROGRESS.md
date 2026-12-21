@@ -1,22 +1,22 @@
 # Execution checklist
 
-See [scope](MASTER_PROMPT.md) by phase. Remaining work for open items is the stated acceptance check unless qualified below.
+See [runtime audit](RUNTIME_AUDIT.md) for post-release evidence. See [scope](MASTER_PROMPT.md) by phase. Remaining work for open items is the stated acceptance check unless qualified below.
 
 Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 ---|---|---|---|---
 1 | Inventory 30 sources with dated URLs | scope | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
 2 | Score and gate candidates with rationale | 1 | Verified | 16 repositories, 23 discovery sources and 24 scored candidates. See research/research-progress.md for remaining uncertainty.
-3 | Map 24 topics to tested skill packages | 1 | Implemented | 28 skills cover all topic groups. See ROUTING.md. Client behavior unverified.
+3 | Map 24 topics to tested skill packages | 1 | Implemented | 28 skills cover all topic groups. See ROUTING.md. Five workflows sampled live.
 4 | Establish canonical package layout | scope | Verified | 28 packages passed skill-creator and local structural checks.
 5 | Validate names, descriptions and resources | 4 | Verified | 28 packages passed skill-creator and local structural checks.
 6 | Report discovery, activation and memory estimates | 5 | Verified | Generated estimates in SKILL_CATALOG.md checked for drift.
 7 | Check trigger boundaries and combinations | 5 | Implemented | Routing and exclusions documented. Five Codex skill selections and one negative case observed. Controlled comparisons pending.
 8 | Resolve nine profiles and overrides | 5 | Verified | python scripts/validate.py passed profile, catalog, link and provenance checks. Standard to Student and back passed with --sync in temporary homes.
-9 | Track shared roots and owned files | 8 | Verified | All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
-10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Handover prose and live agent routing remain manual.
-13 | Exercise reversible installs in temporary roots | 9 | Verified | All nine profiles exercised in temporary homes. Copies, Windows junctions and rollback passed. Symlinks skipped.
+9 | Track shared roots and owned files | 8 | Verified | Nine profiles exercised in temporary homes. Live Codex confirmed 18 → 14 → 18. Copies, Windows junctions and rollback passed. Symlinks skipped.
+10 | Initialize empty and existing projects | 5 | Verified | Five Windows continuity tests passed. Live Codex continuity verified on a sample project.
+11 | Separate stable facts from session state | 10 | Verified | Five Windows continuity tests passed. Live Codex continuity verified on a sample project.
+12 | Cover stale, dirty and missing recovery states | 11 | Verified | Five Windows continuity tests passed. Live Codex continuity verified on a sample project.
+13 | Exercise reversible installs in temporary roots | 9 | Verified | Nine profiles exercised in temporary homes. Live Codex confirmed 18 → 14 → 18. Copies, Windows junctions and rollback passed. Symlinks skipped.
 14 | Check adapter paths against official sources | 1 | Implemented | Codex and Copilot SDK discovery verified. Other clients pending. Cursor experimental.
 15 | Verify pinned offline and remote bootstrap | 13 | Implemented | Offline ZIP digest, traversal rejection, profile overrides and repeat install passed. Public retrieval untested.
 16 | Run tests and provide comparable evaluation tasks | 5,13 | Implemented | 23 Windows tests, 22 passed and one skip. Five-condition evaluation harness ready. Live results pending.
