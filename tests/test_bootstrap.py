@@ -2,7 +2,7 @@ import hashlib
 import json
 import subprocess
 import sys
-import tempfile
+from fixtures_home import scratch
 import unittest
 import zipfile
 from pathlib import Path
@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class Bootstrap(unittest.TestCase):
     def test_verified_package(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with scratch() as tmp:
             project = Path(tmp)
             archive = project / "test.zip"
             cfg = project / "lock.json"

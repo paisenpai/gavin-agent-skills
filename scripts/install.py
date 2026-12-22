@@ -1,10 +1,12 @@
 """Manage only unchanged entries recorded in this checkout's installation manifest."""
 import argparse
+import copy
 import hashlib
 import json
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
 from contextlib import ExitStack
 from pathlib import Path
@@ -65,7 +67,7 @@ def move(source, target, undo):
     undo.callback(target.rename, source)
 
 
-def manage(root, args, selected, undo, temps):
+def records_for(root):
     for path in (root.parent, root):
         if linked(path) or (path.exists() and not path.is_dir()):
             raise ValueError(f"Unsafe skills root: {path}")
@@ -78,6 +80,15 @@ def manage(root, args, selected, undo, temps):
         raise ValueError("Invalid manifest")
     for key in records:
         slug(key)
+        if not isinstance(records[key], dict):
+            raise ValueError(f"Invalid ownership record: {key}")
+    return records
+
+
+def manage(root, args, selected, undo, temps):
+    records = records_for(root)
+    manifest = root.parent / ".gavin-managed.json"
+    backups = root.parent / ".gavin-backups"
     action = args.action
     if action == "doctor" and args.exact:
         if selected is None:
@@ -108,7 +119,7 @@ def manage(root, args, selected, undo, temps):
                 raise ValueError(f"Broken installation: {dst}")
             print("OK", old["mode"], dst, old["version"])
             continue
-        mode = old["mode"] if action == "update" else args.mode
+        mode = old["mode"] if action == "update" or (old and args.mode is None) else args.mode or "copy"
         if not remove:
             if linked(SKILLS) or not (src / "SKILL.md").is_file():
                 raise ValueError(f"Missing or unsafe source: {src}")
@@ -154,6 +165,17 @@ def manage(root, args, selected, undo, temps):
             move(out, manifest, undo)
 
 
+def destinations(agent, project):
+    paths = set(PATHS.values()) if agent == "all" else {PATHS[agent]}
+    base = (project or Path.home()).expanduser().resolve(strict=True)
+    if project and (base == ROOT or ROOT in base.parents):
+        raise ValueError("Choose an application outside the central checkout")
+    if not base.is_dir():
+        raise ValueError("Expected an existing directory")
+    for path in sorted(paths):
+        yield base / path, sorted(name for name, value in PATHS.items() if value == path)
+
+
 def run(args):
     if args.list:
         print("Profiles:", *sorted(p.stem for p in (ROOT / "profiles").glob("*.json")))
@@ -169,17 +191,23 @@ def run(args):
         raise ValueError("Exclusions require a profile or skill")
     if args.sync and (not args.profile or args.action != "install"):
         raise ValueError("--sync requires install with an explicit profile")
-    paths = set(PATHS.values()) if args.agent == "all" else {PATHS[args.agent]}
-    base = (args.project or Path.home()).expanduser().resolve(strict=True)
-    if args.project and (base == ROOT or ROOT in base.parents):
-        raise ValueError("Choose an application outside the central checkout")
+    roots = list(destinations(args.agent, args.project))
     with ExitStack() as temps, ExitStack() as undo:
-        for path in sorted(paths):
-            manage(base / path, args, selected, undo, temps)
+        for root, clients in roots:
+            if args.sync and len(clients) > 1:
+                print("Shared installation affects", ", ".join(clients))
+            manage(root, args, selected, undo, temps)
+        if args.sync and not args.dry_run:
+            check = copy.copy(args)
+            check.action, check.sync, check.exact = "doctor", False, True
+            for root, _ in roots:
+                manage(root, check, selected, undo, temps)
         undo.pop_all()
 
 
 def main(action="install", argv=None):
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.set_defaults(action=action)
     parser.add_argument("--agent", choices=[*PATHS, "all"], default="codex")

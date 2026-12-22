@@ -29,18 +29,26 @@ EXTRA = {
 }
 
 
-def initialize(project, mode="minimal", dry_run=False):
+def initialize(project, mode="minimal", dry_run=False, package_root=False):
     root = Path(project).resolve(strict=True)
     if not root.is_dir():
         raise ValueError("Expected an existing project directory")
+    markers = ("package.json", "pyproject.toml", "Cargo.toml", "go.mod", "pom.xml",
+               "build.gradle", "build.gradle.kts", "composer.json")
+    if package_root and not any((root / name).is_file() and not (root / name).is_symlink()
+                                for name in markers):
+        raise ValueError("Explicit package root needs a local package manifest")
+    nested = False
     for parent in (root, *root.parents):
         if ((parent / "skills/project-init/SKILL.md").exists()
                 and (parent / "docs/MASTER_PROMPT.md").exists()):
             raise ValueError("Refusing to scaffold inside the central library")
-        if parent != root and (parent / ".git").exists() and not (root / ".git").exists():
-            raise ValueError("Use the project root or initialize manually")
+        if parent != root and (parent / ".git").exists():
+            nested = True
+    if nested and not (root / ".git").exists() and not package_root:
+        raise ValueError("Use the project root or select a package with --package-root")
     branch = "unknown"
-    if (root / ".git").exists():
+    if (root / ".git").exists() or (nested and package_root):
         try:
             result = subprocess.run(["git", "symbolic-ref", "--short", "HEAD"], cwd=root,
                                     capture_output=True, text=True, encoding="utf-8")
@@ -81,8 +89,10 @@ if __name__ == "__main__":
     parser.add_argument("project")
     parser.add_argument("--mode", choices=["minimal", "standard", "comprehensive"], default="minimal")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--package-root", action="store_true",
+                        help="Explicitly select a manifest-bearing package within a monorepo")
     args = parser.parse_args()
     try:
-        initialize(args.project, args.mode, args.dry_run)
+        initialize(args.project, args.mode, args.dry_run, args.package_root)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))

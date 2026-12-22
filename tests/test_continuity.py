@@ -1,6 +1,6 @@
 import subprocess
 import sys
-import tempfile
+from fixtures_home import scratch
 import unittest
 from pathlib import Path
 
@@ -12,10 +12,12 @@ TEMPLATE = SKILLS / "session-handover/templates/HANDOVER.md"
 
 class Continuity(unittest.TestCase):
     def setUp(self):
-        temp = tempfile.TemporaryDirectory(prefix="project memory ")
+        temp = scratch("project memory ")
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
         self.note = self.root / "HANDOVER.md"
+        if any((p / ".git").exists() for p in self.root.parents):
+            self.git("init", "-q", "-b", "fixture")
 
     def command(self, *args, success=True):
         result = subprocess.run(args, cwd=self.root, capture_output=True, text=True)
@@ -31,9 +33,9 @@ class Continuity(unittest.TestCase):
 
     def test_minimal_and_preview(self):
         self.init("--dry-run")
-        self.assertEqual(list(self.root.iterdir()), [])
+        self.assertEqual([p for p in self.root.iterdir() if p.name != ".git"], [])
         self.init()
-        self.assertEqual({p.name for p in self.root.iterdir()},
+        self.assertEqual({p.name for p in self.root.iterdir() if p.name != ".git"},
                          {"AGENTS.md", "README.md", "HANDOVER.md"})
         self.assertIn("unverified", self.note.read_text())
 
@@ -66,7 +68,10 @@ class Continuity(unittest.TestCase):
         self.assertFalse(self.note.exists())
 
     def test_recovery(self):
-        self.git("init", "-b", "topic")
+        if (self.root / ".git").exists():
+            self.git("symbolic-ref", "HEAD", "refs/heads/topic")
+        else:
+            self.git("init", "-b", "topic")
         self.git("commit", "--allow-empty", "-m", "start")
         rev = self.git("rev-parse", "HEAD")
         secret = "private-fixture-value"
@@ -94,3 +99,19 @@ class Continuity(unittest.TestCase):
         self.note.write_text("Branch: topic\nImplementation commit: " + "1" * 40)
         self.assertIn("Commit unavailable", check())
         self.assertIn("Branch changed", check())
+
+    def test_nested_boundaries(self):
+        self.git("init", "-q")
+        child = self.root / "package café"
+        child.mkdir()
+        self.command(sys.executable, INIT, child, success=False)
+        self.command(sys.executable, INIT, child, "--package-root", success=False)
+        (child / "package.json").write_text("{}")
+        self.command(sys.executable, INIT, child, success=False)
+        self.command(sys.executable, INIT, child, "--package-root")
+        self.assertTrue((child / "HANDOVER.md").is_file())
+        repo = self.root / "independent"
+        self.git("init", "-q", str(repo))
+        self.command(sys.executable, INIT, repo)
+        self.assertTrue((repo / "AGENTS.md").is_file())
+        self.assertFalse(self.note.exists())

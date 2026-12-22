@@ -1,7 +1,7 @@
 import io
 import os
 import sys
-import tempfile
+from fixtures_home import scratch
 import unittest
 from contextlib import redirect_stdout, redirect_stderr
 from pathlib import Path
@@ -14,7 +14,7 @@ import library
 
 class InstallTests(unittest.TestCase):
     def setUp(self):
-        tmp = tempfile.TemporaryDirectory(prefix="test skills ")
+        tmp = scratch(prefix="test skills ")
         self.addCleanup(tmp.cleanup)
         self.home = Path(tmp.name)
         self.root = self.home / ".agents/skills"
