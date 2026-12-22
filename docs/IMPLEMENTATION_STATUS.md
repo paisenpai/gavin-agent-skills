@@ -4,7 +4,7 @@ Local review branch codex/v0.2.0 retains the [runtime audit](RUNTIME_AUDIT.md) f
 
 [Benchmark fixtures](V0.2_BENCHMARKS.md) are validated offline. [Live smoke results](V0.2_SMOKE.md) show exact discovery and inconsistent automatic activation. [Full evaluation](V0.2_LIVE.md) covers 204 CLI trials and targeted retests. Linux and macOS, hosted CI and online bootstrap remain open. See [handover](HANDOVER.md) before continuing.
 
-Eight targeted checks passed with Subscription and [Gavin preferences](GAVIN_WORKFLOW.md). Earlier measurements used the historical profile sets.
+The global Subscription migration passed exact installation and native Codex and Copilot discovery checks. Eight targeted checks passed with Subscription and [Gavin preferences](GAVIN_WORKFLOW.md). Earlier measurements used the historical profile sets.
 
 ## Historical status for 0.1.0
 

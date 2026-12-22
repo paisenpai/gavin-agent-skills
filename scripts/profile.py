@@ -19,7 +19,7 @@ def compare(current, target):
 def inspect(args):
     profiles = {p.stem: profile(p.stem) for p in sorted((ROOT / "profiles").glob("*.json"))}
     if args.command == "list":
-        print("Free (default): lower usage. Subscription: Free plus engineering specialists.")
+        print("AI model access presets only. Free (default) loads fewer skills. Subscription adds specialists for paid model plans.")
         for key, skills in profiles.items():
             print(key, len(skills), names(skills))
         return

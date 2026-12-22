@@ -22,10 +22,10 @@ Review the preview first. The default creates copies under your home directory. 
 
 Profile | Best fit | Approximate discovery tokens
 ---|---|---:
-free | Free tier (default). Nine skills for debugging, verification, project setup and continuity | 432
-subscription | Paid usage. All nine plus twelve specialists including frontend, APIs, databases, cloud and CI | 1,047
+free | Free AI model access (default). Nine skills for debugging, verification, project setup and continuity | 432
+subscription | Paid AI model access. All nine plus twelve specialists including frontend, APIs, databases, cloud and CI | 1,047
 
-These presets guide skill discovery. Neither changes your account, enforces quotas or requires a particular plan. For the tested routing behavior, follow the [Gavin project setup](docs/GAVIN_WORKFLOW.md).
+This is a personal skills library. Free and Subscription describe your AI model access, such as free ChatGPT, Claude or Gemini usage versus ChatGPT Plus or Claude Pro. The repository has no pricing tiers. Neither changes your account, enforces quotas or requires a particular plan. For the tested routing behavior, follow the [Gavin project setup](docs/GAVIN_WORKFLOW.md).
 
 Estimates use four UTF-8 bytes per token. Discovery, one active body and optional references have separate costs. The [catalog](docs/SKILL_CATALOG.md) lists membership, triggers, dependencies and examples. Recommendations reflect coverage and estimated cost. See the [204 live trials](docs/V0.2_LIVE.md) for observed scores, usage and limitations.
 

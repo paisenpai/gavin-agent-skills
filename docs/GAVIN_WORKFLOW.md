@@ -1,6 +1,6 @@
 # Choose a usage profile
 
-Free is the default. Choose Subscription if you regularly work across application layers or plan cloud deployments. Both work with any account. There is no account detection, billing change or guarantee of a particular usage limit.
+This personal library has no paid tier. Free (default) is for free AI model allowances such as ChatGPT, Claude or Gemini. Subscription is for paid AI model access such as ChatGPT Plus or Claude Pro. Both work with any account. There is no account detection, billing change or guarantee of a particular usage limit.
 
 Profile | Skills | Discovery estimate | Included work
 ---|---:|---:|---
@@ -54,3 +54,11 @@ Fresh French database translation | None | 10,650
 The first five use the unchanged [routing prompts](../benchmarks/routing.json). Each trial used a fresh temporary Git repository, Subscription installed locally, Gavin project initialization, native discovery of exactly 21 enabled custom paths and an ephemeral read-only Codex session. The requested model was gpt-6.3-astra at low effort. Global custom paths were disabled per process. The four language tasks issued no shell commands. Both hosting trials attempted external verification that failed under network restrictions. No current pricing claims are verified.
 
 All eight matched the expected route. These observations cover the combined setup. They do not establish causation, bare-profile selection, or guaranteed behavior across clients. Changes in both project guidance and membership prevent a direct comparison with the older Comprehensive run. SHA-256 and inventories matched for 47 monitored global files.
+
+## Global installation check
+
+A Windows migration from Standard to Subscription updated both managed directories and added cloud-engineering, cicd and compliance-review. No managed names were removed. The two roots matched all 21 source packages each. Three existing configuration files retained identical hashes. Both skill roots contained only managed names before migration.
+
+Codex CLI and the VS Code Copilot SDK each discovered 21 distinct enabled global skills at the intended paths in two fresh Git projects. The other five adapters were checked at the filesystem level only. No agent accounts were configured.
+
+Seven bare Codex projects tested the global copies without naming skills. CI/CD and compliance returned the expected skill contents. The CI/CD command batch also had a nonzero exit in the empty project. Pluralization and translation avoided skill reads. Conflicting requirements and hosting skipped the intended skills. Expanding an abbreviation triggered QA. All three misses routed correctly in separate fresh projects initialized with Gavin preferences. No project-local skills were installed. These are targeted observations, not an activation guarantee.
