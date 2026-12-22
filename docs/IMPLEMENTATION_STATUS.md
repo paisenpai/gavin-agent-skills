@@ -21,3 +21,5 @@ The [local review candidate](DELIVERY.md) implements 28 workflows, nine profiles
 ## Branch separation
 
 Branch split in progress. Remote dev preserved before any change to main.
+
+The production candidate at d220206 contains 77 files and 131,528 tracked bytes versus 152 files and 606,190 bytes at ab689f8. Tests used a clean extraction with external test drivers. Prior main and v0.1.0 upgrades passed in synthetic homes. Two independent temporary project installs returned 21 enabled Codex project skills each and no discovery errors. These are discovery checks only. No new model calls. The earlier eight activation observations apply to unchanged routing instructions. Checkpoint and handover authoring remain model behaviors.

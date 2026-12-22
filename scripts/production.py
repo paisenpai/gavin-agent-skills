@@ -81,6 +81,8 @@ def promote(base):
     if git("rev-parse", base + "^{tree}") == tree:
         print("Already published", base)
         return
+    subprocess.run([sys.executable, "-X", "utf8", "-m", "unittest", "discover", "-s", "tests"],
+                   cwd=ROOT, check=True)
     for script in ("validate", "release", "smoke_release"):
         subprocess.run([sys.executable, "-X", "utf8", "scripts/" + script + ".py"],
                        cwd=ROOT, check=True)
