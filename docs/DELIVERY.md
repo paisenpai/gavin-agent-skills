@@ -1,4 +1,10 @@
-# Gavin Agent Skills · 0.1.0 review candidate
+# Gavin Agent Skills 0.2.0 review candidate
+
+See [release notes](../CHANGELOG.md), [Gavin workflow](GAVIN_WORKFLOW.md), [profile costs](V0.2_BENCHMARKS.md) and [verification](V0.2_PROGRESS.md). Build from a clean commit with `python scripts/release.py`. The local ZIP and SHA-256 file under dist/ are excluded from Git.
+
+Run `python scripts/smoke_release.py --previous dist/gavin-agent-skills-0.1.0.zip` with the original reviewed archive for upgrade coverage. Omit the option for a clean-install check alone. For an application lock matching the new archive use `python scripts/bootstrap.py ../app/skills.lock.json --project ../app --archive dist/gavin-agent-skills-0.2.0.zip`. See [cloud setup](CLOUD.md) before generating the lock.
+
+## Historical delivery notes for 0.1.0
 
 [Repository](https://github.com/paisenpai/gavin-agent-skills) · Published branch [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). Main subsequently became the default. See the [local runtime audit](RUNTIME_AUDIT.md) for the later changes. Release files are built under dist/ and excluded from Git. The ZIP contains a tracked source snapshot. Git history is available in the repository.
 

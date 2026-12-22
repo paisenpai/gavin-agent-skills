@@ -1,5 +1,7 @@
 # Routing and overlap
 
+For v0.2 use the [114 offline cases](../benchmarks/README.md) to check intended routing. They include two positive and two negative prompts per package plus ambiguous and multi-skill cases. Use one lead and read a linked resource only when its condition applies. The [Gavin workflow](GAVIN_WORKFLOW.md) supplies an optional concise preference.
+
 Start with the actual request and project instructions. Use the [catalog](SKILL_CATALOG.md) descriptions to select a lead. Load another skill only when a distinct decision requires it. No mandatory dependencies or recursive invocation. Follow host permissions, user scope and applicable repository instructions. Resolve contradictions before consequential actions. Explicitly ask to use a skill by name or use the [client picker](COMPATIBILITY.md).
 
 Request | Lead | Add only if needed | Boundary and optional tool

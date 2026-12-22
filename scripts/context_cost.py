@@ -49,8 +49,8 @@ def report(name):
         if title == "Session recovery":
             extra = tokens(read(SKILLS / "session-handover/templates/HANDOVER.md"))
             if "session-resume" in active:
-                extra += tokens("Uncommitted changes\\nCommit matches HEAD\\n".replace("\\n", "\n"))
-        missing = ", ".join(sorted(wanted - active)) or "—"
+                extra += tokens("Uncommitted changes\nCommit matches HEAD\n")
+        missing = ", ".join(sorted(wanted - active)) or "none"
         rows.append(f"{title} | {core} | {optional} | {extra} | {base + core + optional + extra} | {missing}")
     return "\n".join(rows)
 

@@ -2,6 +2,8 @@
 
 An agent is a coding assistant that can inspect files and use tools when permitted. A skill is a short procedure it can choose for a specific task. This repository is the reusable library. Your application keeps its own memory in ordinary text files, so another agent can continue later.
 
+For substantial projects with hosting and delivery work, follow the [Gavin setup guide](GAVIN_WORKFLOW.md). It includes profile switching and a concise project instruction.
+
 ## Install once
 
 Download and extract a reviewed ZIP. Keep the folder somewhere permanent. Open a terminal there. Check `python --version` for Python 3.9 or newer. On Windows try py instead of python, or on Mac and Linux try python3.

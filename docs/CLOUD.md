@@ -11,8 +11,8 @@ Use a trusted Python 3.9+ runner in a container, Codespace, dev container, CI se
   "repository": "paisenpai/gavin-agent-skills",
   "version": "replace-with-40-lowercase-hex-commit",
   "sha256": "replace-with-64-lowercase-hex-digest",
-  "profile": "student",
-  "additionalSkills": ["backend"],
+  "profile": "gavin",
+  "additionalSkills": ["performance"],
   "excludedSkills": []
 }
 ```
@@ -21,7 +21,7 @@ From the runner directory, choose one command. Replace relative paths for your e
 
 ```sh
 python scripts/bootstrap.py ../app/skills.lock.json --project ../app --cache .cache
-python scripts/bootstrap.py ../app/skills.lock.json --project ../app --archive dist/gavin-agent-skills-0.1.0.zip
+python scripts/bootstrap.py ../app/skills.lock.json --project ../app --archive dist/gavin-agent-skills-0.2.0.zip
 python scripts/doctor.py --project ../app
 ```
 

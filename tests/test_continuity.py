@@ -58,6 +58,14 @@ class Continuity(unittest.TestCase):
         self.assertFalse(self.note.exists())
         self.assertIn("docs/HANDOVER.md", (self.root / "AGENTS.md").read_text())
 
+    def test_scoped_preferences(self):
+        self.init("--preferences", "gavin")
+        instructions = self.root / "AGENTS.md"
+        self.assertIn("concise progress", instructions.read_text())
+        instructions.write_bytes(b"existing instructions")
+        self.init("--preferences", "gavin")
+        self.assertEqual(instructions.read_bytes(), b"existing instructions")
+
     def test_library_guard(self):
         (self.root / "docs").mkdir()
         (self.root / "docs/MASTER_PROMPT.md").touch()

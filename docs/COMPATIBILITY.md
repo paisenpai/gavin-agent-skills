@@ -1,5 +1,7 @@
 # Discovery matrix · checked 2026-12-22
 
+Rechecked the linked official paths for v0.2. Codex and Copilot observations below are historical v0.1 evidence. For v0.2 the isolated installer verifies files and resources only. Native discovery, automatic selection and successful use are separate checks. No hosted environment or client UI is certified. In particular Windows Codex may ignore a redirected HOME. For live comparisons use separate disposable OS accounts or VMs, verify actual registered paths first and avoid a production profile switch.
+
 Each path is relative to the user's home or to the project root. Install a directory per skill containing SKILL.md with name and description. Match on description, then load the body and only linked resources needed. The local installer checks files. Codex discovery and selected automatic routes were exercised on Windows. The VS Code Copilot SDK also enumerated the Standard profile. Other clients and hosted environments still need live checks.
 
 Agent | Path for both scopes | Activation and constraints | Evidence

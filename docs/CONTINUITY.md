@@ -25,3 +25,11 @@ The last command requires Git. It checks root HANDOVER.md then docs/HANDOVER.md 
 ## Switching machines
 
 Before closing temporary environments, persist approved work in a durable volume or authorized remote. A local checkpoint cannot restore a discarded workspace. On the next machine install skills separately, open the same project revision, and ask the agent to locate instructions and summarize its next step. Reconcile discrepancies before editing. Never transfer credentials through project notes.
+
+## Checkpoint choices
+
+A model can decide to record a milestone when project instructions request it. The initializer deterministically creates missing files, and the inspector reads Git signals. Neither watches a session or infers which feature is complete. No hooks are installed.
+
+[Codex hooks](https://developers.openai.com/codex/hooks/) and [Claude Code hooks](https://code.claude.com/docs/en/hooks) document PreCompact. Check the client version, organizational controls and event payload before opting in. A reviewed local handler can emit a reminder or capture a redacted branch and revision in a designated project file. Constrain the root and execution time, avoid transcript ingestion and test interruption. Do not overwrite a handover or publish changes from a hook. A crash can precede the event. The portable fallback is to request Checkpoint or maintain the existing note manually.
+
+For an independent nested repository run the initializer at its Git root. For a selected monorepo package preview `python skills/project-init/scripts/initialize.py "../app/packages/web" --package-root --dry-run`. A recognized manifest is required. Unmarked nested paths are refused. Review parent guidance before choosing package-specific notes.

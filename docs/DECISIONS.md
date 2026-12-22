@@ -11,3 +11,10 @@ Use original, self-contained Agent Skills with flat name and description metadat
 - Keep model trials offline and manual until a comparable evaluation environment is available. Use UTF-8 bytes divided by four as an inexpensive estimate and keep it separate from model usage.
 - The runtime audit adds an opt-in exact membership check while retaining additive installs. Use the shared global Antigravity path to avoid duplicate copies. Keep the native Codex probe separate from offline validation.
 - The owner explicitly authorized publication of the development branch and a draft PR. GitHub had no existing branches. Publish only the authorized branch and leave creation of a separate review base to the owner.
+
+## v0.2 decisions · 2026-12-22
+
+- Preserve 28 packages and use conditional links. Four UI references are small enough to search directly. A separate database would add distribution and refresh costs.
+- Keep Gavin as Standard plus four capabilities. Project preferences are explicit and create-only. Profile membership cannot set inference parameters.
+- Keep additive installation, explicit reconciliation and the original manifests. Switch reuses synchronization and checks exact membership before closing the rollback stack. Process termination still needs manual reconciliation.
+- Keep the nested-root guard. Accept an explicitly selected manifest-bearing package and use disposable independent Git fixtures. Treat native discovery and automatic routing as different measurements.

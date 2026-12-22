@@ -29,7 +29,7 @@ EXTRA = {
 }
 
 
-def initialize(project, mode="minimal", dry_run=False, package_root=False):
+def initialize(project, mode="minimal", dry_run=False, package_root=False, preferences=None):
     root = Path(project).resolve(strict=True)
     if not root.is_dir():
         raise ValueError("Expected an existing project directory")
@@ -57,6 +57,13 @@ def initialize(project, mode="minimal", dry_run=False, package_root=False):
         except FileNotFoundError:
             pass
     files = MINIMAL.copy()
+    if preferences == "gavin":
+        files["AGENTS.md"] += (
+            "\n\nDefault to concise progress and direct implementation. Keep code and verification "
+            "complete. Preserve conventions, challenge unsupported assumptions with evidence and "
+            "ask only for consequential unresolved decisions. Prefer suitable free tools and check "
+            "operating costs. Teach on request. Checkpoint before interruption."
+        )
     if mode != "minimal":
         docs = STANDARD.copy()
         if mode == "comprehensive":
@@ -89,10 +96,12 @@ if __name__ == "__main__":
     parser.add_argument("project")
     parser.add_argument("--mode", choices=["minimal", "standard", "comprehensive"], default="minimal")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--preferences", choices=["gavin"],
+                        help="Add optional defaults to a newly created AGENTS.md only")
     parser.add_argument("--package-root", action="store_true",
                         help="Explicitly select a manifest-bearing package within a monorepo")
     args = parser.parse_args()
     try:
-        initialize(args.project, args.mode, args.dry_run, args.package_root)
+        initialize(args.project, args.mode, args.dry_run, args.package_root, args.preferences)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))

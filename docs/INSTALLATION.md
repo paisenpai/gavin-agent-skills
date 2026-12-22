@@ -16,6 +16,16 @@ Treat these as alternatives. Review the output using --dry-run before writing. A
 
 ## Profile changes
 
+Use `python scripts/profile.py list` for resolved sets and `python scripts/profile.py current --agent codex` to inspect managed names and detect deviations. Custom sets show the closest profile by symmetric difference. This describes membership, not freshness or live activation. Use `python scripts/profile.py compare student standard` for the direction of a change.
+
+```sh
+python scripts/profile.py switch gavin --agent codex --dry-run
+python scripts/profile.py switch gavin --agent codex
+python scripts/doctor.py --agent codex --profile gavin --exact
+```
+
+Switch reuses --sync and checks exact membership before releasing rollback data. Use --extra NAME for each additional skill you want to keep. Use --project "../My App" to target a project. Existing modes are retained on switch unless overridden. New skills use copies by default. See [Gavin examples](GAVIN_WORKFLOW.md).
+
 Repeated --skill selects individual packages or augments an explicit profile. Repeated --exclude removes names from the selection. Installs are additive. To reconcile the entire managed directory with a smaller set, preview the following, including any custom additions you want to retain.
 
 ```sh

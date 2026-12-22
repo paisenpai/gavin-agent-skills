@@ -29,3 +29,7 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 23 | Inspect diff, safety and test evidence | 16 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
 24 | Audit definition of done and gaps | 1–23 | Verified | Reviewed staged changes, checked common secret patterns, tested archive. See delivery report for outstanding external checks.
 25 | Deliver branch, report and fallback archive | 24 | Verified | GitHub confirmed 307b525 on [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). ZIP smoke checks passed. Main was subsequently created at c3c7150. No source difference at that point.
+
+## Enhancement
+
+Track current work in the [v0.2 checklist](V0.2_PROGRESS.md). This table retains the v0.1 baseline.

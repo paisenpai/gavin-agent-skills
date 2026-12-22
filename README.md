@@ -1,5 +1,7 @@
 # Agent Skills
 
+**v0.2.0** · [Gavin workflow](docs/GAVIN_WORKFLOW.md) · [Release notes](CHANGELOG.md) · [Measurements](docs/V0.2_BENCHMARKS.md)
+
 28 portable workflows for software development, debugging, review and project continuity. Install a profile once per machine. Keep application decisions, verification and handovers in each project so another agent can resume without a transcript.
 
 [Start here](docs/GETTING_STARTED.md) · [Compare profiles and all 28 skills](docs/SKILL_CATALOG.md) · [Installation](docs/INSTALLATION.md) · [Session guide](docs/CONTINUITY.md)
@@ -20,15 +22,18 @@ Review the preview first. The default creates copies under your home directory. 
 
 Profile | Best fit | Approximate discovery tokens
 ---|---|---:
-minimal | Debugging, verification and ongoing session notes | 463
-standard | Recommended for everyday work including initialization, UI, APIs, databases and review | 1,034
-student | Local-first learning, cost awareness and portable project setup | 815
-frontend / backend | Specialist application work | 688 / 806
-full-stack | Application, delivery and architecture | 1,323
-cloud / devops | Infrastructure, costs and release operations | 824 / 933
-comprehensive | All workflows including explicit library maintenance | 1,617
+minimal | Debugging, verification and ongoing session notes | 370
+standard | Recommended for everyday work including initialization, UI, APIs, databases and review | 891
+gavin | Standard plus cost-aware coaching, cloud, CI and compliance | 1,109
+student | Local-first learning, cost awareness and portable project setup | 676
+frontend / backend | Specialist application work | 573 / 713
+full-stack | Application, delivery and architecture | 1,164
+cloud / devops | Infrastructure, costs and release operations | 715 / 824
+comprehensive | All workflows including explicit library maintenance | 1,458
 
 Estimates use four UTF-8 bytes per token. Discovery, one active body and optional references have separate costs. The [catalog](docs/SKILL_CATALOG.md) lists membership, triggers, dependencies and examples. Recommendations reflect coverage and estimated cost. [Behavioral comparisons](benchmarks/README.md) are pending.
+
+For an existing managed set, preview replacement with `python scripts/profile.py switch gavin --dry-run`. Switching affects every client reading that folder. See [exact verification and extras](docs/INSTALLATION.md).
 
 ## Client support
 
@@ -39,7 +44,7 @@ claude-code | .claude/skills | Documented
 gemini-cli, copilot, opencode, antigravity | .agents/skills | Documented compatibility directories
 cursor | .agents/skills | Experimental
 
-Windows copies and junctions were exercised in temporary roots. The local Codex and Copilot runtimes enumerated all 18 Standard skills. Codex selected five sampled workflows. Linux, macOS, symlinks and hosted sessions await live verification. See [evidence and limitations](docs/COMPATIBILITY.md). For a new machine reinstall from the same reviewed revision. For a different agent reuse the path or install its adapter and open the same project revision. Keep credentials and client permissions separate.
+Windows copies and junctions were exercised in temporary roots. In the prior v0.1 audit the local Codex and Copilot runtimes enumerated all 18 Standard skills. Codex selected five sampled workflows. Linux, macOS, symlinks and hosted sessions await live verification. See [evidence and limitations](docs/COMPATIBILITY.md). For a new machine reinstall from the same reviewed revision. For a different agent reuse the path or install its adapter and open the same project revision. Keep credentials and client permissions separate.
 
 ## Maintain an installation
 
