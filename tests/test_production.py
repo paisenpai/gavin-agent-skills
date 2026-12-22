@@ -6,9 +6,19 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from production import ROOT, manifest, verify_files
+from release import write_archive
 
 
 class Production(unittest.TestCase):
+    def test_release_uses_exact_committed_bytes(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "test.zip"
+            write_archive(path, "HEAD")
+            verify_files(path)
+            first = path.read_bytes()
+            write_archive(path, "HEAD")
+            self.assertEqual(path.read_bytes(), first)
+
     def test_archive_rejects_removed_extra_and_modified_files(self):
         paths = manifest()
         with tempfile.TemporaryDirectory() as folder:

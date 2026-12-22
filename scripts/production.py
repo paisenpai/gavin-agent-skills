@@ -32,7 +32,7 @@ def manifest():
     return paths
 
 
-def production_tree(rev="HEAD"):
+def production_entries(rev):
     listing = {line.split("\t")[1]: line for line in git("ls-tree", "-r", rev).splitlines()}
     records = []
     for name in manifest():
@@ -40,6 +40,11 @@ def production_tree(rev="HEAD"):
         if not entry.startswith(("100644 blob ", "100755 blob ")):
             raise ValueError(name)
         records.append(entry)
+    return records
+
+
+def production_tree(rev="HEAD"):
+    records = production_entries(rev)
     with tempfile.TemporaryDirectory() as tmp:
         env = dict(os.environ, GIT_INDEX_FILE=str(Path(tmp) / "index"))
         git("read-tree", "--empty", env=env)

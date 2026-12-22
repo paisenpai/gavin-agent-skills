@@ -28,3 +28,7 @@ Earlier presets combined role, experience and budget. Free is now the low-contex
 ## Branch separation
 
 Use an exact production.txt allowlist. Keep history intact and promote a reviewed snapshot with the previous main as its only parent.
+
+## CI portability
+
+Use Ubuntu 24.04 for the available Python 3.9 binary. ZIP creation reads the same approved entries as promotion, with raw Git blobs, UTC commit time and fixed file modes. Only branch promotion needs Git object writes.

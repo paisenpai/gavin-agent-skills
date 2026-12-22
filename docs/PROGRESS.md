@@ -47,3 +47,7 @@ Global follow-up — [Subscription migration and discovery checks](USAGE_PROFILE
 - [x] Published main 26072fc and verified independent shallow clones of main and dev.
 
 - [x] Build the approved tree in a disposable index. Validate the actual archive and run external runtime tests.
+
+## CI portability
+
+- [x] Pin the legacy interpreter runner and exercise byte-for-byte packaging twice. Check the dev push in GitHub Actions before treating hosted validation as complete.
