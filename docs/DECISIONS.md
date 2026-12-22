@@ -18,3 +18,7 @@ Use original, self-contained Agent Skills with flat name and description metadat
 - Keep Gavin as Standard plus four capabilities. Project preferences are explicit and create-only. Profile membership cannot set inference parameters.
 - Keep additive installation, explicit reconciliation and the original manifests. Switch reuses synchronization and checks exact membership before closing the rollback stack. Process termination still needs manual reconciliation.
 - Keep the nested-root guard. Accept an explicitly selected manifest-bearing package and use disposable independent Git fixtures. Treat native discovery and automatic routing as different measurements.
+
+## Two usage profiles
+
+Earlier presets combined role, experience and budget. Free is now the low-context default. Subscription inherits Free and covers general development and delivery. Former Gavin coaching is an opt-in extra. Keep the old manifests in benchmarks/legacy solely for historical scoring. Keep project-specific routing in optional local instructions, outside the global skill bodies.

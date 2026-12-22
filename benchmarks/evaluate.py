@@ -28,7 +28,9 @@ def load(path):
 
 
 def installed(profile):
-    return set() if profile == "none" else resolve_profile(profile)
+    if profile in ("free", "subscription"):
+        return resolve_profile(profile)
+    return set() if profile == "none" else resolve_profile(profile, directory=BASE / "legacy")
 
 
 def routing(skills):
@@ -53,7 +55,7 @@ def select(options, available):
 
 def matrix(tier="full", profiles=None, tasks=None, limit=None):
     default_profiles, default_tasks = DEFAULTS[tier]
-    profiles = select(default_profiles if profiles is None else profiles, PROFILES)
+    profiles = select(default_profiles if profiles is None else profiles, PROFILES + ("free", "subscription"))
     skills = installed("comprehensive")
     fixtures = list(routing(skills)) if tier == "routing" else load(BASE / "tasks.json")
     ids = [t["id"] for t in fixtures]
@@ -204,7 +206,7 @@ if __name__ == "__main__":
     new.add_argument("--model", required=True)
     new.add_argument("--settings", required=True)
     new.add_argument("--tier", choices=DEFAULTS, default="full")
-    new.add_argument("--profiles", nargs="+", choices=PROFILES)
+    new.add_argument("--profiles", nargs="+", choices=PROFILES + ("free", "subscription"))
     new.add_argument("--tasks", nargs="+")
     new.add_argument("--limit", type=int)
     for action in ("report", "pending"):

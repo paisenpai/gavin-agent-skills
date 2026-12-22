@@ -19,6 +19,7 @@ def compare(current, target):
 def inspect(args):
     profiles = {p.stem: profile(p.stem) for p in sorted((ROOT / "profiles").glob("*.json"))}
     if args.command == "list":
+        print("Free (default): lower usage. Subscription: Free plus engineering specialists.")
         for key, skills in profiles.items():
             print(key, len(skills), names(skills))
         return

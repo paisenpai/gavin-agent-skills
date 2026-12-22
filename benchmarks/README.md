@@ -12,6 +12,10 @@ python benchmarks/evaluate.py pending ../trial.json
 python benchmarks/evaluate.py report ../trial.json
 ```
 
+## Current profiles
+
+The default historical matrices remain frozen for replay. Their retired manifests live under legacy/ and are unavailable to the installer. For a current comparison use `python benchmarks/evaluate.py create ../current.json --profiles none free subscription --model MODEL --settings SETTINGS`. Creating a sheet is offline.
+
 ## Workload
 
 - Tier 1 runs locally. The first two commands check fixture and profile mappings, links, catalog estimates and synthetic scoring. Use python scripts/validate.py to check the generated catalog against disk.

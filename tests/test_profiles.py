@@ -30,32 +30,40 @@ class Profiles(unittest.TestCase):
         self.assertEqual(success, result.returncode == 0, result.stderr)
         return result.stdout.decode("ascii")
 
-    def test_exact_gavin(self):
-        self.assertEqual(len(profile("gavin")), 22)
-        self.assertEqual(profile("gavin"), profile("standard") |
-                         {"cloud-engineering", "cicd", "compliance-review", "student-workflow"})
-        self.assertIn("Shared installation", self.cli("switch", "gavin", "--dry-run"))
+    def test_usage_tiers(self):
+        self.assertEqual({p.stem for p in (ROOT / "profiles").glob("*.json")},
+                         {"free", "subscription"})
+        self.assertEqual(len(profile("free")), 9)
+        self.assertIn("project-init", profile("free"))
+        self.assertNotIn("student-workflow", profile("subscription"))
+        self.cli("switch", "gavin", success=False)
         self.assertFalse(self.root.exists())
-        self.cli("switch", "gavin")
-        self.assertIn("Current: gavin", self.cli("current", "--agent", "gemini-cli"))
-        self.assertIn("Remove:", self.cli("switch", "student", "--dry-run"))
-        self.cli("switch", "student", "--extra", "performance")
+
+    def test_exact_subscription(self):
+        self.assertEqual(len(profile("subscription")), 21)
+        self.assertLess(profile("free"), profile("subscription"))
+        self.assertIn("Shared installation", self.cli("switch", "subscription", "--dry-run"))
+        self.assertFalse(self.root.exists())
+        self.cli("switch", "subscription")
+        self.assertIn("Current: subscription", self.cli("current", "--agent", "gemini-cli"))
+        self.assertIn("Remove:", self.cli("switch", "free", "--dry-run"))
+        self.cli("switch", "free", "--extra", "performance")
         status = self.cli("current")
         self.assertIn("Current: custom", status)
         self.assertIn("Additional: performance", status)
-        self.assertEqual({p.name for p in self.root.iterdir()}, profile("student") | {"performance"})
+        self.assertEqual({p.name for p in self.root.iterdir()}, profile("free") | {"performance"})
 
     def test_modified_reference(self):
-        self.cli("switch", "standard")
+        self.cli("switch", "subscription")
         ref = self.root / "frontend/references/screens.md"
         self.assertEqual(ref.read_bytes(), (SKILLS / "frontend/references/screens.md").read_bytes())
         ref.write_bytes(b"personal edit")
-        self.cli("switch", "student", success=False)
+        self.cli("switch", "free", success=False)
         self.assertEqual(ref.read_bytes(), b"personal edit")
-        self.assertEqual({p.name for p in self.root.iterdir()}, profile("standard"))
+        self.assertEqual({p.name for p in self.root.iterdir()}, profile("subscription"))
 
     def test_interrupt_and_failed_verification(self):
-        self.cli("switch", "standard", "--agent", "all")
+        self.cli("switch", "subscription", "--agent", "all")
         before = install.inventory(self.project)
         original = install.manage
         for error in [KeyboardInterrupt, OSError]:
@@ -66,7 +74,7 @@ class Profiles(unittest.TestCase):
             with patch.object(install, "manage", fail), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
                 with self.assertRaises((error, SystemExit)):
                     install.main(argv=["--project", str(self.project), "--agent", "all",
-                                       "--profile", "student", "--sync"])
+                                       "--profile", "free", "--sync"])
             self.assertEqual(before, install.inventory(self.project))
 
     def test_update_resources(self):

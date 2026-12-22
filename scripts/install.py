@@ -183,7 +183,7 @@ def run(args):
         return
     selected = None
     if args.action == "install" or args.profile or args.skill:
-        base = profile(args.profile or "standard") if args.profile or not args.skill else set()
+        base = profile(args.profile or "free") if args.profile or not args.skill else set()
         selected = (base | members(args.skill)) - members(args.exclude)
         if not selected:
             raise ValueError("Empty selection")
@@ -214,7 +214,7 @@ def main(action="install", argv=None):
     scope = parser.add_mutually_exclusive_group()
     scope.add_argument("--project", type=Path, nargs="?", const=Path.cwd())
     scope.add_argument("--global", action="store_true", help="user home (default)")
-    parser.add_argument("--profile")
+    parser.add_argument("--profile", help="free (default) or subscription")
     parser.add_argument("--skill", action="append", default=[])
     parser.add_argument("--exclude", action="append", default=[])
     parser.add_argument("--mode", choices=["copy", "link", "junction"], default="copy")

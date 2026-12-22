@@ -62,6 +62,8 @@ class Continuity(unittest.TestCase):
         self.init("--preferences", "gavin")
         instructions = self.root / "AGENTS.md"
         self.assertIn("concise progress", instructions.read_text())
+        self.assertIn("without tools or skills", instructions.read_text())
+        self.assertIn("cloud-engineering", instructions.read_text())
         instructions.write_bytes(b"existing instructions")
         self.init("--preferences", "gavin")
         self.assertEqual(instructions.read_bytes(), b"existing instructions")

@@ -70,11 +70,9 @@ def catalog():
     repeated = [sorted(names) for names in paragraphs.values() if len(names) > 1]
     require(not repeated, f"Duplicated paragraphs: {repeated}")
     profiles = {p.stem: profile(p.stem) for p in sorted((ROOT / "profiles").glob("*.json"))}
-    require(profiles["comprehensive"] == entries.keys(), "Coverage differs from comprehensive")
-    require(set("minimal standard student backend frontend cloud devops full-stack gavin".split()) <= profiles.keys(),
-            "Missing profile")
-    for key, budget in {"minimal": 463, "standard": 1034, "student": 815,
-                        "gavin": 1268, "comprehensive": 1617}.items():
+    require(set(profiles) == {"free", "subscription"}, "Expected two usage profiles")
+    require(profiles["free"] < profiles["subscription"], "Subscription must extend Free")
+    for key, budget in {"free": 450, "subscription": 1098}.items():
         require(sum(entries[n][1] for n in profiles[key]) <= budget,
                 f"Review discovery cost increase for {key}")
     report = [f"# Skill catalog · {VERSION}", "",
@@ -91,7 +89,7 @@ def catalog():
                    "Skill | Purpose and trigger | Discovery | Body | Profiles",
                    "---|---|---:|---:|---"])
     for name, (desc, size, body) in sorted(entries.items(), key=lambda pair: -pair[1][2]):
-        included = ", ".join(k for k, names in profiles.items() if name in names)
+        included = ", ".join(k for k, names in profiles.items() if name in names) or "optional"
         report.append(f"[{name}](../skills/{name}/SKILL.md) | {desc} | {size} | {body} | {included}")
     report.extend(["", "## Illustrative incremental loads", ""])
     for names in ["systematic-debugging", "implementation-planning frontend quality-assurance",
@@ -132,7 +130,7 @@ def audit():
     for path in ROOT.glob("*.md"):
         links(path, ROOT)
     for task in json.loads(read(ROOT / "benchmarks/tasks.json")):
-        require(not task["skill"] or task["skill"] in profile("comprehensive"), task["id"])
+        require(not task["skill"] or (SKILLS / task["skill"] / "SKILL.md").is_file(), task["id"])
 
 
 if __name__ == "__main__":

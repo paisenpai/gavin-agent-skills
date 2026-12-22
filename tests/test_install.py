@@ -62,12 +62,12 @@ class InstallTests(unittest.TestCase):
 
     def test_shared_global(self):
         with patch.object(Path, "home", return_value=self.home), redirect_stdout(io.StringIO()):
-            install.main(argv=["--global", "--agent", "all", "--profile", "standard"])
+            install.main(argv=["--global", "--agent", "all", "--profile", "subscription"])
             install.main("doctor", ["--agent", "all"])
         self.assertEqual(len(list(self.home.glob("**/.gavin-managed.json"))), 2)
-        self.assertEqual(len(list(self.root.iterdir())), len(library.profile("standard")))
-        self.cli("--profile", "minimal", "--sync", "--exclude", "tool-efficiency")
-        self.assertEqual(len(list(self.root.iterdir())), len(library.profile("minimal")) - 1)
+        self.assertEqual(len(list(self.root.iterdir())), len(library.profile("subscription")))
+        self.cli("--profile", "free", "--sync", "--exclude", "tool-efficiency")
+        self.assertEqual(len(list(self.root.iterdir())), len(library.profile("free")) - 1)
 
     def test_profile_roundtrip(self):
         roots = [self.home / name for name in set(library.PATHS.values())]
@@ -76,7 +76,7 @@ class InstallTests(unittest.TestCase):
             (root / "personal/SKILL.md").write_bytes(b"untouched")
             (root.parent / "config.json").write_bytes(b'{"mine":true}')
         with patch.object(Path, "home", return_value=self.home), redirect_stdout(io.StringIO()):
-            for name in ("standard", "student", "standard"):
+            for name in ("subscription", "free", "subscription"):
                 install.main(argv=["--agent", "all", "--global", "--profile", name, "--sync"])
                 install.main("doctor", ["--agent", "all", "--profile", name, "--exact"])
                 for root in roots:
@@ -85,13 +85,13 @@ class InstallTests(unittest.TestCase):
                     self.assertEqual((root.parent / "config.json").read_bytes(), b'{"mine":true}')
 
     def test_stale_profile_detected(self):
-        self.cli("--profile", "standard")
-        self.cli("--profile", "student")
+        self.cli("--profile", "subscription")
+        self.cli("--profile", "free")
         with self.assertRaises(SystemExit):
-            self.cli("--profile", "student", "--exact", action="doctor")
+            self.cli("--profile", "free", "--exact", action="doctor")
         self.assertTrue(self.skill.exists())
-        self.cli("--profile", "student", "--sync")
-        self.cli("--profile", "student", "--exact", action="doctor")
+        self.cli("--profile", "free", "--sync")
+        self.cli("--profile", "free", "--exact", action="doctor")
         self.assertFalse(self.skill.exists())
 
     def test_antigravity_project(self):

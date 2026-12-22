@@ -18,12 +18,12 @@ TASKS = {
     "Schema migration": ("database", "database/references/migration.md"),
     "Small documentation change": ("", ""),
 }
-PROFILES = ("minimal", "student", "standard", "gavin", "comprehensive")
+PROFILES = ("free", "subscription")
 
 
 def report(name):
     packages = {}
-    for skill in profile("comprehensive"):
+    for skill in sorted(p.name for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()):
         _, discovery, body = metadata(read(SKILLS / skill / "SKILL.md"), skill)
         files = list((SKILLS / skill).rglob("*"))
         refs, templates = [sum(tokens(read(p)) for p in files
@@ -57,6 +57,6 @@ def report(name):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--profile", choices=PROFILES, default="gavin")
+    parser.add_argument("--profile", choices=PROFILES, default="subscription")
     sys.stdout.reconfigure(errors="backslashreplace")
     print(report(parser.parse_args().profile))

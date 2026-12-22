@@ -77,5 +77,5 @@ def check(expected):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--profile", default="standard")
+    parser.add_argument("--profile", default="free")
     check(profile(parser.parse_args().profile))

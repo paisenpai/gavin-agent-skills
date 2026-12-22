@@ -59,10 +59,10 @@ def initialize(project, mode="minimal", dry_run=False, package_root=False, prefe
     files = MINIMAL.copy()
     if preferences == "gavin":
         files["AGENTS.md"] += (
-            "\n\nDefault to concise progress and direct implementation. Keep code and verification "
-            "complete. Preserve conventions, challenge unsupported assumptions with evidence and "
-            "ask only for consequential unresolved decisions. Prefer suitable free tools and check "
-            "operating costs. Teach on request. Checkpoint before interruption."
+            "\n\nUse concise progress. Verify changes. For word meanings, abbreviations, grammar or "
+            "translation answer directly without tools or skills. Otherwise read the installed lead "
+            "first: competing requirements or compatibility decisions -> engineering-principles; "
+            "hosting costs or providers -> cloud-engineering; bug fixes -> systematic-debugging."
         )
     if mode != "minimal":
         docs = STANDARD.copy()

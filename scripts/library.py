@@ -28,14 +28,17 @@ def members(names):
     return set(names)
 
 
-def profile(name, seen=()):
+def profile(name, seen=(), *, directory=None):
     if name in seen:
         raise ValueError(f"Circular profile: {seen}")
-    path = ROOT / "profiles" / (slug(name) + ".json")
+    directory = directory or ROOT / "profiles"
+    path = directory / (slug(name) + ".json")
+    if not path.is_file():
+        raise ValueError(f"Unknown profile {name}. Choose free or subscription.")
     spec = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(spec, dict) or set(spec) - {"extends", "skills", "exclude"}:
         raise ValueError(f"Invalid profile: {name}")
-    base = profile(spec["extends"], seen + (name,)) if "extends" in spec else set()
+    base = profile(spec["extends"], seen + (name,), directory=directory) if "extends" in spec else set()
     result = (base | members(spec["skills"])) - members(spec.get("exclude", []))
     if not result:
         raise ValueError("Empty profile")

@@ -23,7 +23,7 @@ class Bootstrap(unittest.TestCase):
                             out.write(file, "gavin-agent-skills-test/" + file.relative_to(ROOT).as_posix())
                 out.writestr("scripts/install.py", "raise RuntimeError()")
             config = dict(repository="paisenpai/gavin-agent-skills", version="1"*40,
-                          profile="minimal", additionalSkills=["frontend"], excludedSkills=["tool-efficiency"])
+                          profile="free", additionalSkills=["frontend"], excludedSkills=["tool-efficiency"])
 
             def run(expected):
                 cfg.write_text(json.dumps(config))

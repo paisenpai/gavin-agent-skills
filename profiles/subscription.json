@@ -1,0 +1,17 @@
+{
+  "extends": "free",
+  "skills": [
+    "agentic-development",
+    "backend",
+    "cicd",
+    "cloud-engineering",
+    "code-review",
+    "compliance-review",
+    "database",
+    "documentation",
+    "frontend",
+    "git-workflow",
+    "implementation-planning",
+    "software-development"
+  ]
+}

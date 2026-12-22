@@ -50,8 +50,8 @@ def exercise(archive, digest, base, previous=None):
         user = home / ".agents/skills/personal"
         user.mkdir()
         (user / "SKILL.md").write_bytes(b"mine")
-        run("scripts/profile.py", "switch", "gavin")
-        run("scripts/doctor.py", "--profile", "gavin", "--exact")
+        run("scripts/profile.py", "switch", "subscription")
+        run("scripts/doctor.py", "--profile", "subscription", "--exact")
         assert (user.parent / "frontend/references/screens.md").is_file()
         run("scripts/uninstall.py")
         assert list(user.parent.iterdir()) == [user]
@@ -75,10 +75,10 @@ def exercise(archive, digest, base, previous=None):
     lock = project / "skills.lock.json"
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT).decode().strip()
     lock.write_text(json.dumps(dict(repository="paisenpai/gavin-agent-skills", version=revision,
-                                    sha256=digest, profile="gavin", additionalSkills=["performance"])))
+                                    sha256=digest, profile="subscription", additionalSkills=["performance"])))
     run("scripts/bootstrap.py", lock, "--project", project, "--archive", archive)
     run("scripts/doctor.py", "--project", project)
-    assert {p.name for p in (project / ".agents/skills").iterdir()} == profile("gavin") | {"performance"}
+    assert {p.name for p in (project / ".agents/skills").iterdir()} == profile("subscription") | {"performance"}
 
 
 if __name__ == "__main__":
