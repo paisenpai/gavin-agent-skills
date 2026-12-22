@@ -44,6 +44,6 @@ Global follow-up — [Subscription migration and discovery checks](USAGE_PROFILE
 
 - [x] Verified remote dev backup at ab689f8. Classified all 152 files and 28 skills.
 - [x] Validate isolated release, exact membership, upgrades and native discovery.
-- [ ] Publish and verify both branches.
+- [x] Published main 26072fc and verified independent shallow clones of main and dev.
 
 - [x] Build the approved tree in a disposable index. Validate the actual archive and run external runtime tests.

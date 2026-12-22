@@ -20,6 +20,8 @@ The [local review candidate](DELIVERY.md) implements 28 workflows, nine profiles
 
 ## Branch separation
 
-Branch split in progress. Remote dev preserved before any change to main.
+Branch separation complete. The complete original commit was pushed to dev before any change to main.
 
 The production candidate at d220206 contains 77 files and 131,528 tracked bytes versus 152 files and 606,190 bytes at ab689f8. Tests used a clean extraction with external test drivers. Prior main and v0.1.0 upgrades passed in synthetic homes. Two independent temporary project installs returned 21 enabled Codex project skills each and no discovery errors. These are discovery checks only. No new model calls. The earlier eight activation observations apply to unchanged routing instructions. Checkpoint and handover authoring remain model behaviors.
+
+Production main 26072fc was promoted from dev 75bf3d7. All 152 baseline paths remain on dev. Main contains 77 files, 27 skills and two profiles. Development passed 41 tests with one skip. A separate GitHub shallow clone of main passed 26 runtime tests with one skip plus clean global installation, exact doctor, update and removal in an isolated home. Both skips reflect Windows symlink privileges. Main checkout files measured 131,528 bytes plus 113,942 bytes of shallow Git metadata. Actual storage varies. Full history was retained. No hosted CI results or new live activation results claimed.
