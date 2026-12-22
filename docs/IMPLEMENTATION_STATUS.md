@@ -17,3 +17,7 @@ The [local review candidate](DELIVERY.md) implements 28 workflows, nine profiles
 - **Next**. Test remaining clients and verify Linux and macOS. See [handover](HANDOVER.md).
 
 [Global skill routing](USAGE_PROFILES.md) supersedes project setup for the configured agents. Eight fresh Codex routes matched. Cursor remains unconfigured.
+
+## Branch separation
+
+Branch split in progress. Remote dev preserved before any change to main.

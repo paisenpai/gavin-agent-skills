@@ -39,3 +39,8 @@ Current follow-up — [two usage profiles and targeted routing checks](USAGE_PRO
 Global follow-up — [Subscription migration and discovery checks](USAGE_PROFILES.md#global-installation-check).
 
 [Global skill routing](USAGE_PROFILES.md) supersedes project setup for the configured agents. Eight fresh Codex routes matched. Cursor remains unconfigured.
+
+## Branch separation
+
+- [x] Verified remote dev backup at ab689f8. Classified all 152 files and 28 skills.
+- [ ] Validate isolated release, publish and verify both branches.
