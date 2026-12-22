@@ -59,13 +59,13 @@ class Continuity(unittest.TestCase):
         self.assertIn("docs/HANDOVER.md", (self.root / "AGENTS.md").read_text())
 
     def test_scoped_preferences(self):
-        self.init("--preferences", "gavin")
+        self.init("--preferences", "skill-routing")
         instructions = self.root / "AGENTS.md"
         self.assertIn("concise progress", instructions.read_text())
         self.assertIn("without tools or skills", instructions.read_text())
         self.assertIn("cloud-engineering", instructions.read_text())
         instructions.write_bytes(b"existing instructions")
-        self.init("--preferences", "gavin")
+        self.init("--preferences", "skill-routing")
         self.assertEqual(instructions.read_bytes(), b"existing instructions")
 
     def test_library_guard(self):

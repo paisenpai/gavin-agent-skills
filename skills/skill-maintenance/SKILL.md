@@ -1,6 +1,6 @@
 ---
 name: skill-maintenance
-description: Only on explicit request to maintain Gavin Agent Skills, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills.
+description: Only on explicit request to maintain the skill library, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills.
 ---
 
 # skill maintenance

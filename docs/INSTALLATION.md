@@ -24,7 +24,7 @@ python scripts/profile.py switch subscription --agent codex
 python scripts/doctor.py --agent codex --profile subscription --exact
 ```
 
-Switch reuses --sync and checks exact membership before releasing rollback data. Use --extra NAME for each additional skill you want to keep. Use --project "../My App" to target a project. Existing modes are retained on switch unless overridden. New skills use copies by default. See [Gavin examples](GAVIN_WORKFLOW.md).
+Switch reuses --sync and checks exact membership before releasing rollback data. Use --extra NAME for each additional skill you want to keep. Use --project "../My App" to target a project. Existing modes are retained on switch unless overridden. New skills use copies by default. See [profile examples](USAGE_PROFILES.md).
 
 Repeated --skill selects individual packages or augments an explicit profile. Repeated --exclude removes names from the selection. Installs are additive. To reconcile the entire managed directory with a smaller set, preview the following, including any custom additions you want to retain.
 

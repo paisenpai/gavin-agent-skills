@@ -4,7 +4,7 @@ Local review branch codex/v0.2.0 retains the [runtime audit](RUNTIME_AUDIT.md) f
 
 [Benchmark fixtures](V0.2_BENCHMARKS.md) are validated offline. [Live smoke results](V0.2_SMOKE.md) show exact discovery and inconsistent automatic activation. [Full evaluation](V0.2_LIVE.md) covers 204 CLI trials and targeted retests. Linux and macOS, hosted CI and online bootstrap remain open. See [handover](HANDOVER.md) before continuing.
 
-The global Subscription migration passed exact installation and native Codex and Copilot discovery checks. Eight targeted checks passed with Subscription and [Gavin preferences](GAVIN_WORKFLOW.md). Earlier measurements used the historical profile sets.
+The global Subscription migration passed exact installation and native Codex and Copilot discovery checks. Eight targeted checks passed with Subscription and [Gavin preferences](USAGE_PROFILES.md). Earlier measurements used the historical profile sets.
 
 ## Historical status for 0.1.0
 
@@ -15,3 +15,5 @@ The [local review candidate](DELIVERY.md) implements 28 workflows, nine profiles
 - **Unverified**. Remaining client routing and host-specific link behavior, Linux, macOS, Windows symlinks, public ZIP retrieval, hosted CI and comparative model trials. Cursor is experimental. No model benchmark results claimed.
 - **Published**. GitHub confirmed [codex/skills-foundation](https://github.com/paisenpai/gavin-agent-skills/tree/codex/skills-foundation). Main became the default at c3c7150. Audit changes remain local. The maintenance refresh hit API limits after five checks. The original 16 repository snapshots remain in research/.
 - **Next**. Test remaining clients and verify Linux and macOS. See [handover](HANDOVER.md).
+
+[Global skill routing](USAGE_PROFILES.md) supersedes project setup for the configured agents. Eight fresh Codex routes matched. Cursor remains unconfigured.

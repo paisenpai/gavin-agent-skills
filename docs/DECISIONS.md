@@ -22,3 +22,5 @@ Use original, self-contained Agent Skills with flat name and description metadat
 ## Two usage profiles
 
 Earlier presets combined role, experience and budget. Free is now the low-context default. Subscription inherits Free and covers general development and delivery. Former Gavin coaching is an opt-in extra. Keep the old manifests in benchmarks/legacy solely for historical scoring. Keep project-specific routing in optional local instructions, outside the global skill bodies.
+
+[Global skill routing](USAGE_PROFILES.md) supersedes project setup for the configured agents. Eight fresh Codex routes matched. Cursor remains unconfigured.

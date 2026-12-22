@@ -57,7 +57,7 @@ def initialize(project, mode="minimal", dry_run=False, package_root=False, prefe
         except FileNotFoundError:
             pass
     files = MINIMAL.copy()
-    if preferences == "gavin":
+    if preferences == "skill-routing":
         files["AGENTS.md"] += (
             "\n\nUse concise progress. Verify changes. For word meanings, abbreviations, grammar or "
             "translation answer directly without tools or skills. Otherwise read the installed lead "
@@ -96,7 +96,7 @@ if __name__ == "__main__":
     parser.add_argument("project")
     parser.add_argument("--mode", choices=["minimal", "standard", "comprehensive"], default="minimal")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--preferences", choices=["gavin"],
+    parser.add_argument("--preferences", choices=["skill-routing"],
                         help="Add optional defaults to a newly created AGENTS.md only")
     parser.add_argument("--package-root", action="store_true",
                         help="Explicitly select a manifest-bearing package within a monorepo")

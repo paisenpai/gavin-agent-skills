@@ -40,7 +40,7 @@ Skill | Purpose and trigger | Discovery | Body | Profiles
 [documentation](../skills/documentation/SKILL.md) | Write or audit README files, technical guides, runbooks, API examples and architecture records. Route session state to handover. Skip isolated translations and vocabulary questions. | 56 | 310 | subscription
 [student-workflow](../skills/student-workflow/SKILL.md) | Coach a learner through small reproducible steps when they request study help, focus support or a learning plan. Leave hosting budgets to cloud-engineering. | 51 | 302 | optional
 [milestone-checkpoint](../skills/milestone-checkpoint/SKILL.md) | Checkpoint progress during ongoing development or before compaction. Record a milestone and next action. Use handover for session closure. | 47 | 297 | free, subscription
-[skill-maintenance](../skills/skill-maintenance/SKILL.md) | Only on explicit request to maintain Gavin Agent Skills, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills. | 51 | 277 | optional
+[skill-maintenance](../skills/skill-maintenance/SKILL.md) | Only on explicit request to maintain the skill library, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills. | 51 | 277 | optional
 
 ## Illustrative incremental loads
 

@@ -2,7 +2,7 @@
 
 An agent is a coding assistant that can inspect files and use tools when permitted. A skill is a short procedure it can choose for a specific task. This repository is the reusable library. Your application keeps its own memory in ordinary text files, so another agent can continue later.
 
-For substantial projects with hosting and delivery work, follow the [Gavin setup guide](GAVIN_WORKFLOW.md). It includes profile switching and a concise project instruction.
+For substantial projects with hosting and delivery work, follow the [usage profile guide](USAGE_PROFILES.md). It includes profile switching and global skill routing.
 
 ## Install once
 

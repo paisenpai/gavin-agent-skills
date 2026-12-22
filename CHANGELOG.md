@@ -2,7 +2,9 @@
 
 ## 0.2.0 · local review candidate · 2026-12-22
 
-- Replaced ten installation choices with Free and Subscription. Existing copies stay in place. See [migration and routing evidence](docs/GAVIN_WORKFLOW.md).
+- Added global skill routing and renamed the optional project fallback to skill-routing.
+
+- Replaced ten installation choices with Free and Subscription. Existing copies stay in place. See [migration and routing evidence](docs/USAGE_PROFILES.md).
 - Recorded [204 Windows CLI observations and eight targeted retests](docs/V0.2_LIVE.md). Split first-skill matching, lead reads and abstentions in the offline report. Refined selection guidance and validation checks. Automatic selection remains variable.
 
 - Adds Gavin, a 22-skill profile, and profile list, current, compare and switch commands. Switching reconciles selected managed skills and checks the result inside the rollback boundary. Preserve extras explicitly.

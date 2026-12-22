@@ -1,6 +1,6 @@
 # Memory layout
 
-For an explicit Gavin preference request, pass --preferences gavin to add concise routing instructions to newly created AGENTS.md only. Keep existing user guidance intact. Installing a profile does not activate a communication mode.
+Use global skill routing by default. Only for a project-specific fallback, pass --preferences skill-routing to include routing guidance in a new AGENTS.md. Existing files stay intact.
 
 In a monorepo prefer shared root instructions. For an explicitly requested independent package, check parent instructions and the package manifest before using `--package-root` with the package directory. The helper recognizes package.json, pyproject.toml, Cargo.toml, go.mod, pom.xml, build.gradle, build.gradle.kts or composer.json. It never creates parent notes. A nested Git project with its own .git needs no flag. For packages use Git from the selected package and compare scoped paths manually during resume. The automatic Git inspector expects a repository root.
 
