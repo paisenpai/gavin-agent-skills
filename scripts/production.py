@@ -1,5 +1,6 @@
 """Build the production tree without modifying a checkout, branch or real index."""
 import argparse
+import hashlib
 import os
 from pathlib import Path
 import subprocess
@@ -48,6 +49,8 @@ def production_tree(rev="HEAD"):
 
 def verify_files(archive):
     paths = manifest()
+    blobs = {line.split("\t")[1]: line.split()[2] for line in git("ls-tree", "-r", "HEAD").splitlines()}
+    algorithm = git("rev-parse", "--show-object-format")
     prefix = archive.stem + "/"
     with zipfile.ZipFile(archive) as package, tempfile.TemporaryDirectory() as tmp:
         files = [n for n in package.namelist() if not n.endswith("/")]
@@ -55,7 +58,9 @@ def verify_files(archive):
             raise ValueError("Archive differs from production list")
         # Extract only listed files and compare against the reviewed sources.
         for name in paths:
-            if package.read(prefix + name) != (ROOT / name).read_bytes():
+            data = package.read(prefix + name)
+            header = f"blob {len(data)}\0".encode()
+            if hashlib.new(algorithm, header + data).hexdigest() != blobs[name]:
                 raise ValueError(f"Content mismatch: {name}")
             package.extract(prefix + name, tmp)
         root = Path(tmp) / archive.stem

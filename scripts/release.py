@@ -18,7 +18,7 @@ def build():
     out = ROOT / "dist"
     out.mkdir(exist_ok=True)
     path = out / (prefix + ".zip")
-    git("archive", "--format=zip", "--prefix=" + prefix + "/", "-o", str(path), production_tree(rev))
+    git("archive", "--format=zip", "--mtime=" + git("show", "-s", "--format=%cI", rev), "--prefix=" + prefix + "/", "-o", str(path), production_tree(rev))
     verify_files(path)
     with zipfile.ZipFile(path) as archive:
         if archive.testzip() or prefix + "/README.md" not in archive.namelist():
