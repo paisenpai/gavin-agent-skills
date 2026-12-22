@@ -1,9 +1,11 @@
 ---
 name: systematic-debugging
-description: Diagnose errors, broken APIs, failing tests, hangs and regressions of unknown cause. Skip routine checks of a known fix.
+description: Use for every requested bug fix, even a one-line patch with regression tests. Diagnose errors, hangs and broken APIs.
 ---
 
 # systematic debugging
+
+For a small, obvious defect, use the shortest path. Show one failing input, make the minimal correction and check a boundary case plus a typical case. State which tests ran. Use the investigation below when the cause is unclear.
 
 1. Pin expected and actual observations to an input, revision and environment. Reproduce safely on the untouched baseline. For intermittent failures count runs and record seed, timing and concurrency.
 2. Find the earliest divergence. Follow a request ID across boundaries, inspect the first relevant stack frame and chained cause, compare redacted configuration, locked dependencies and data against a working case. For latency split queue, I/O and compute before optimizing.

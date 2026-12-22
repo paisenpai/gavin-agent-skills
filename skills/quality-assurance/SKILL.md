@@ -1,6 +1,6 @@
 ---
 name: quality-assurance
-description: Choose tests, add regression coverage or verify releases against acceptance criteria. Use debugging for an unexplained failure. Skip text edits.
+description: Plan tests, add coverage or verify releases. For a bug fix with regression tests, start with systematic-debugging. Skip mechanical text edits.
 ---
 
 # quality assurance

@@ -1,6 +1,6 @@
 ---
 name: student-workflow
-description: Guide a learning task, limited usage budget or overwhelming development goal through small reproducible steps. Use for explicit coaching or focus support. Skip unsolicited tutorials.
+description: Coach a learner through small reproducible steps when they request study help, focus support or a learning plan. Leave hosting budgets to cloud-engineering.
 ---
 
 # Student workflow
