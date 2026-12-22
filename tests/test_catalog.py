@@ -40,7 +40,7 @@ class Catalog(unittest.TestCase):
 
     def test_benchmarks(self):
         sheet = evaluate.create("fixture", "offline")
-        self.assertEqual(len(sheet["runs"]), 75)
+        self.assertEqual(len(sheet["runs"]), 90)
         result = evaluate.summarize(sheet)
         self.assertEqual(result["none"]["observations"], 0)
         row = sheet["runs"][15]

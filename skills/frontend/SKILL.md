@@ -13,3 +13,10 @@ Inspect the existing route, adjacent screens, design tokens and actual content. 
 4. Where available run the application in supported browsers. Walk the main flow by keyboard and touch-sized viewport. Check narrow and wide screenshots, zoom, overflow, contrast, long content and failed requests. Compare against existing baselines and add focused interaction tests.
 
 Report the states, viewports and browsers actually exercised. If rendering is unavailable, check markup and behavior with available tests and mark visual verification pending.
+
+## Read only as needed
+
+- For a new direction or inconsistent components use [visual hierarchy and tokens](references/direction.md).
+- For page composition or mobile navigation use [screen patterns and grids](references/screens.md).
+- For forms, asynchronous feedback or motion use [interaction states](references/states.md).
+- For interactive controls or visual acceptance use [accessibility and browser checks](references/review.md).

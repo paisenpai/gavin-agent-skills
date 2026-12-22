@@ -13,3 +13,8 @@ Start with the actual engine and version, access patterns, data volume, ownershi
 - For ETL define encoding, timezone, schema, allowed fields and a durable cursor. Stage records, validate counts and totals, quarantine invalid rows safely, and test replay without duplication.
 
 Report the verified invariants, engine, evidence and recovery procedure. Keep real customer records out of fixtures.
+
+## Read only as needed
+
+- For schema changes and recovery use the [migration and restore checklist](references/migration.md).
+- For integrity, query plans or capacity use [engine-specific checks](references/engines.md).

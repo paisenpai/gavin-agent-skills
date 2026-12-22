@@ -1,0 +1,8 @@
+# Define the observable contract
+
+Follow existing conventions and [HTTP semantics](https://www.rfc-editor.org/rfc/rfc9110). For example, POST to a reports collection could return 201 with a Location for a created report, or 202 with a status resource for accepted work. Keep GET free of requested mutations. For concurrent editing test a stale If-Match precondition and document how the client refreshes.
+
+1. Authenticate through the configured identity layer. Resolve tenant membership server-side. Apply resource and property permissions to reads, writes, exports and nested resolvers. Test an authenticated caller from another tenant, revoked membership and a forbidden field. Protect cookie-authenticated writes against cross-site requests.
+2. Limit bytes before parsing. Check media type, schema, allowed writable fields, units, ranges and cross-field rules. Cap list sizes and resolver fan-out. Return stable machine codes with safe field paths and a correlation ID. Distinguish missing credentials from insufficient permission according to disclosure policy.
+3. For a newest-first feed use a stable tie-breaker such as descending creation time then ID. Bind an opaque cursor to filters and scope, recheck access on every page and document concurrent insert behavior. Exercise tied timestamps and a deleted boundary row.
+4. Set caller and operation quotas according to cost. For throttling document 429 and retry guidance. Publish success, validation and limit examples. Compare the schema with a deployed client, including strict enum handling. Stage breaking changes behind coexistence with usage telemetry and a retirement date.

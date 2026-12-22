@@ -1,0 +1,10 @@
+# Shape the page around the task
+
+Start with natural source order. Grow columns when both regions can hold realistic content. For example, a 17rem filter rail, 2rem gap and 36rem results area need 55rem of available space before outer gutters. Below that width, put filters behind a labelled disclosure with active count and clear action. Keep results and applied filters reachable after closing. Use flexible tracks with a zero minimum where long strings would push a grid outside its parent.
+
+- **Landing page**. Answer who benefits and show a representative outcome near the first action. A product screenshot with a specific caption can replace a row of abstract feature claims. Preserve the meaningful crop on phones.
+- **Application shell**. Keep location, primary navigation and current task distinct. Mark the current destination. Collapse secondary actions before hiding core navigation. In mobile drawers support dismissal, focus restoration and meaningful back navigation. Keep sticky bars clear of focused content and the software keyboard.
+- **Dashboard**. Name the decision, date range, units, comparison period and freshness. Pair each trend with an accessible summary and underlying values. Distinguish missing readings from zero. Preserve filter context on drill-down.
+- **Tables**. Use headers, caption and sort buttons with exposed sort state. Align amounts to the end. Keep related columns together in a named, keyboard-scrollable region when comparison matters. For independent records a stacked view can repeat field labels. Check selection across pages and show the scope before bulk changes.
+- **Authentication**. Support password managers, paste and autofill. Provide recovery and an accessible reveal control. Preserve safe return destinations. Avoid disclosing account existence in failure text.
+- **Settings**. Group by effect and scope. Distinguish personal and team defaults. Separate destructive actions. Choose explicit save for related changes or visible per-field progress for independent updates. Test navigation with unsaved edits.
