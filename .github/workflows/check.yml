@@ -27,7 +27,19 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 scripts/validate.py
-      - run: python -X utf8 -m unittest discover -s tests -v
+      - name: Run unit tests and annotate failures
+        shell: python {0}
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          import unittest
+          suite = unittest.defaultTestLoader.discover("tests")
+          result = unittest.TextTestRunner(verbosity=2).run(suite)
+          for case, trace in result.errors + result.failures:
+              tail = trace.strip()[-1200:].replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+              print(f"::error title={case.id()}::{tail}")
+          if not result.testsRun or not result.wasSuccessful():
+              raise SystemExit(1)
       - run: python -X utf8 scripts/release.py
       - run: python -X utf8 scripts/smoke_release.py
   archive:
