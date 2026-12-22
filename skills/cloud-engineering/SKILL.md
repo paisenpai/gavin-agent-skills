@@ -1,6 +1,6 @@
 ---
 name: cloud-engineering
-description: Compare hosting costs, design cloud deployments or move a workload between providers. Use for capacity, availability and budget decisions. Skip routine edits to existing infrastructure definitions.
+description: Select hosting, plan a deployment or compare cloud costs and portability. Skip changes limited to pipeline or infrastructure syntax.
 ---
 
 # Cloud engineering
@@ -13,3 +13,8 @@ Capture region, residency, workload shape, peak concurrency, runtime behavior, s
 4. Design for the required outage scope. Set alarms for user-visible failures, test restore in isolation, and compare recovery time and lost writes to objectives. Rehearse deployment and rollback in an authorized environment.
 
 Return the recommendation with trade-offs, assumptions, verification evidence and remaining cost or reliability risks.
+
+## Read only as needed
+
+- For a hosting shortlist or student budget use the [selection worksheet](references/selection.md).
+- For availability or migration use [cutover and cleanup](references/recovery.md).

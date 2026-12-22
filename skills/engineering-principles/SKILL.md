@@ -1,6 +1,6 @@
 ---
 name: engineering-principles
-description: Resolve ambiguous implementation scope or conflicting constraints before changing behavior. Use for consequential trade-offs and disputed requirements, skip obvious mechanical edits.
+description: Resolve conflicting constraints or consequential assumptions before editing. Skip clear mechanical changes and full delivery plans.
 ---
 
 # engineering principles
@@ -12,3 +12,5 @@ Separate facts from assumptions. If two plausible readings affect persisted data
 Prefer the existing extension point and conventions. Justify each new dependency or abstraction against a current need. Keep unrelated cleanup out. If blocked on one boundary, complete independent work and record exactly what is missing.
 
 Compare the final diff to the outcome. Exercise the counterexample and changed behavior. Correct mistakes at their source and report the evidence, unresolved assumptions and residual risks.
+
+Stop once the agreed outcome, nearest counterexample and applicable checks pass. If a cleanup hunk could disappear without affecting them, leave it out unless separately requested. Example — accepting zero as a valid count should preserve the default for missing input. One explicit missing-value check can satisfy both without a new configuration layer.

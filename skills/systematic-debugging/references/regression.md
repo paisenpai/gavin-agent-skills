@@ -1,0 +1,9 @@
+# Reduce a regression before changing code
+
+1. Record one failing and one passing invocation with the same fixture, exit status, revision, build flags, runtime, timezone and dependency lock hash. Inspect only relevant configuration names and sanitized values. Keep the first causal exception and the boundary that observed it.
+2. Shrink the input until removing another element changes the outcome. Replace one dependency with a known response. If the failure disappears, replay the real boundary against that same input. This distinguishes malformed output from a consumer assumption.
+3. For environment-only failures compare a matrix of code revision and environment. Run old code under the new runtime and current code under the old one when supported. Freeze other inputs. Compare transitive resolutions and native builds before changing pins. A clean install must happen outside user work.
+4. For a deterministic regression inspect the path history and dependency changes. Use [git bisect](https://git-scm.com/docs/git-bisect) in a clean disposable worktree with known bad and good revisions. Validate both endpoints with the same trusted probe. Exit 0 means good, 125 means untestable. Distinguish build infrastructure failures from the target failure. Inspect historical scripts before running. Finish with `git bisect reset` in that worktree.
+5. Revert just the suspected behavior in a disposable comparison. Verify the reproduction flips and the passing control remains stable. A first bad commit locates a change, not necessarily the defective component.
+
+When CI alone fails, preserve the actual command and producer status before log filters. Check case sensitivity, working directory, generated files, matrix variables, permissions, resource limits and warmed cache. Rebuild cold once to discriminate cache contamination. Keep the artifact identity constant while changing one condition.

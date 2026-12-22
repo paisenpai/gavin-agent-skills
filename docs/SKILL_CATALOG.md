@@ -6,55 +6,55 @@ Estimates round each UTF-8 component up at four bytes per token. No model tokeni
 
 Profile | Skills | Discovery | All bodies | Mean body | Total entry points
 ---|---:|---:|---:|---:|---:
-backend | 14 | 806 | 4909 | 351 | 5715
-cloud | 14 | 824 | 4827 | 345 | 5651
-comprehensive | 28 | 1617 | 9813 | 350 | 11430
-devops | 16 | 933 | 5601 | 350 | 6534
-frontend | 12 | 688 | 4159 | 347 | 4847
-full-stack | 23 | 1323 | 8144 | 354 | 9467
-gavin | 22 | 1268 | 7787 | 354 | 9055
-minimal | 8 | 463 | 2652 | 332 | 3115
-standard | 18 | 1034 | 6319 | 351 | 7353
-student | 14 | 815 | 4722 | 337 | 5537
+backend | 14 | 713 | 5519 | 394 | 6232
+cloud | 14 | 715 | 5541 | 396 | 6256
+comprehensive | 28 | 1458 | 10755 | 384 | 12213
+devops | 16 | 824 | 6431 | 402 | 7255
+frontend | 12 | 573 | 4660 | 388 | 5233
+full-stack | 23 | 1164 | 9034 | 393 | 10198
+gavin | 22 | 1109 | 8571 | 390 | 9680
+minimal | 8 | 370 | 3098 | 387 | 3468
+standard | 18 | 891 | 6877 | 382 | 7768
+student | 14 | 676 | 5280 | 377 | 5956
 
 ## Inventory by descending body size
 
 Skill | Purpose and trigger | Discovery | Body | Profiles
 ---|---|---:|---:|---
-[frontend](../skills/frontend/SKILL.md) | Build or revise interfaces, forms, responsive layouts and component behavior. Use for visual, accessibility and browser interaction work. Skip API-only changes. | 50 | 471 | comprehensive, frontend, full-stack, gavin, standard
+[cicd](../skills/cicd/SKILL.md) | Create or improve CI pipelines, release automation and deployment gates in GitHub Actions, GitLab CI or equivalent systems. Use for automated delivery changes. Skip one-off local checks. | 55 | 523 | comprehensive, devops, full-stack, gavin
+[token-efficiency](../skills/token-efficiency/SKILL.md) | Reduce context or communication cost in long agent sessions. Use for token audits and response modes. Skip routine short replies. | 44 | 474 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
+[frontend](../skills/frontend/SKILL.md) | Design or implement screens, forms, visual hierarchy, accessibility and responsive interactions. Skip API-only work and copy edits. | 42 | 471 | comprehensive, frontend, full-stack, gavin, standard
+[systematic-debugging](../skills/systematic-debugging/SKILL.md) | Diagnose errors, broken APIs, failing tests, hangs and regressions of unknown cause. Skip routine checks of a known fix. | 43 | 446 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
+[cloud-engineering](../skills/cloud-engineering/SKILL.md) | Select hosting, plan a deployment or compare cloud costs and portability. Skip changes limited to pipeline or infrastructure syntax. | 45 | 437 | cloud, comprehensive, devops, full-stack, gavin, student
+[compliance-review](../skills/compliance-review/SKILL.md) | Assess defensive controls, privacy, licensing and compliance readiness against a defined scope. Use for control reviews and evidence collection. Exclude certification and definitive legal judgments. | 61 | 432 | backend, cloud, comprehensive, devops, full-stack, gavin
 [backend](../skills/backend/SKILL.md) | Implement service endpoints, GraphQL resolvers, integrations, webhooks and queued work. Use when changing server contracts, permissions or retry behavior. Skip isolated storage tuning. | 55 | 415 | backend, comprehensive, full-stack, gavin, standard
 [database](../skills/database/SKILL.md) | Design schemas, optimize queries, evolve storage or build repeatable imports and exports. Use for integrity, migrations and data recovery. Skip ordinary endpoint wiring. | 52 | 414 | backend, comprehensive, full-stack, gavin, standard
-[session-handover](../skills/session-handover/SKILL.md) | Handover, end session, save session, save development progress or prepare for another agent. Produce a durable project recovery note. Use checkpoint for brief mid-task saves. | 55 | 414 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[cicd](../skills/cicd/SKILL.md) | Create or improve CI pipelines, release automation and deployment gates in GitHub Actions, GitLab CI or equivalent systems. Use for automated delivery changes. Skip one-off local checks. | 55 | 407 | comprehensive, devops, full-stack, gavin
+[infrastructure](../skills/infrastructure/SKILL.md) | Configure containers, orchestration, infrastructure as code and operating environments. Use for reproducibility, drift, service rollout or incident recovery. Skip provider selection and application-only changes. | 64 | 414 | cloud, comprehensive, devops
+[session-handover](../skills/session-handover/SKILL.md) | Handover at session end or prepare project notes for another agent. Use checkpoint for a brief mid-task save. | 39 | 414 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
+[agentic-development](../skills/agentic-development/SKILL.md) | Coordinate implementation across modules, milestones or concurrent writers. Use for dependency and recovery decisions. Skip routine local edits. | 48 | 406 | comprehensive, full-stack, gavin, standard
 [ai-integration](../skills/ai-integration/SKILL.md) | Design and evaluate model-backed features, structured generation, retrieval and tool orchestration. Use when software calls models or acts on their outputs. Skip ordinary coding assistance. | 58 | 402 | comprehensive
+[tool-efficiency](../skills/tool-efficiency/SKILL.md) | Reduce redundant commands, noisy output and repeated agent tool failures. Skip application performance tuning and routine calls. | 43 | 402 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
 [project-init](../skills/project-init/SKILL.md) | Initialize project, initialize this project, set up project knowledge or agent memory, initialize development workflow, or onboard this repository. Use for persistent project instructions and a first checkpoint. | 63 | 395 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, standard, student
-[cloud-engineering](../skills/cloud-engineering/SKILL.md) | Compare hosting costs, design cloud deployments or move a workload between providers. Use for capacity, availability and budget decisions. Skip routine edits to existing infrastructure definitions. | 61 | 385 | cloud, comprehensive, devops, full-stack, gavin, student
-[compliance-review](../skills/compliance-review/SKILL.md) | Assess defensive controls, privacy, licensing and compliance readiness against a defined scope. Use for control reviews and evidence collection. Exclude certification and definitive legal judgments. | 61 | 374 | backend, cloud, comprehensive, devops, full-stack, gavin
+[architecture](../skills/architecture/SKILL.md) | Evaluate system boundaries, scaling needs, architectural migrations and design trade-offs. Use for durable technical decisions across components. Skip local implementation choices. | 56 | 385 | backend, cloud, comprehensive, devops, full-stack
+[performance](../skills/performance/SKILL.md) | Profile and optimize slow runtime paths, builds, queries, memory or network use. Use for measured resource problems and regression budgets. Skip speculative tuning without a workload. | 56 | 380 | backend, cloud, comprehensive, devops, frontend, full-stack
 [git-workflow](../skills/git-workflow/SKILL.md) | Prepare branches, atomic commits, conflict resolutions, pull requests, releases or safe rollback. Use for requested Git operations and recovery beyond routine status checks. | 54 | 367 | comprehensive, devops, full-stack, gavin, standard, student
 [session-resume](../skills/session-resume/SKILL.md) | Resume project, continue development, pick up where we left off, recover project context or continue after interruption. Use for restoring project state across sessions, not continuing a sentence. | 60 | 367 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[infrastructure](../skills/infrastructure/SKILL.md) | Configure containers, orchestration, infrastructure as code and operating environments. Use for reproducibility, drift, service rollout or incident recovery. Skip provider selection and application-only changes. | 64 | 362 | cloud, comprehensive, devops
-[token-efficiency](../skills/token-efficiency/SKILL.md) | Reduce context usage during long investigations, optimize repeated agent workflows or adjust communication density. Use when context is tight or the user requests a token audit. | 56 | 361 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[agentic-development](../skills/agentic-development/SKILL.md) | Coordinate autonomous implementation across modules, milestones or concurrent contributors. Use when ownership, integration or recovery across steps matters. Skip routine single-file changes. | 60 | 354 | comprehensive, full-stack, gavin, standard
-[systematic-debugging](../skills/systematic-debugging/SKILL.md) | Investigate failing tests, broken APIs, performance regressions or unexpected behavior. Use when the failure mechanism is unclear, before proposing a corrective edit. | 54 | 349 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[architecture](../skills/architecture/SKILL.md) | Evaluate system boundaries, scaling needs, architectural migrations and design trade-offs. Use for durable technical decisions across components. Skip local implementation choices. | 56 | 334 | backend, cloud, comprehensive, devops, full-stack
+[implementation-planning](../skills/implementation-planning/SKILL.md) | Turn a feature, PRD or migration into testable slices, estimates or a technical spec. Skip isolated edits with an obvious check. | 45 | 365 | comprehensive, full-stack, gavin, standard, student
+[engineering-principles](../skills/engineering-principles/SKILL.md) | Resolve conflicting constraints or consequential assumptions before editing. Skip clear mechanical changes and full delivery plans. | 46 | 356 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
+[quality-assurance](../skills/quality-assurance/SKILL.md) | Choose tests, add regression coverage or verify releases against acceptance criteria. Use debugging for an unexplained failure. Skip text edits. | 48 | 342 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
 [technical-research](../skills/technical-research/SKILL.md) | Investigate current technical claims, compare libraries or recommend a technology with evidence. Use for uncertain compatibility, deprecation and adoption decisions. Skip settled local implementation details. | 64 | 326 | comprehensive
-[performance](../skills/performance/SKILL.md) | Profile and optimize slow runtime paths, builds, queries, memory or network use. Use for measured resource problems and regression budgets. Skip speculative tuning without a workload. | 56 | 325 | backend, cloud, comprehensive, devops, frontend, full-stack
 [software-development](../skills/software-development/SKILL.md) | Implement or refactor nontrivial general-purpose code, libraries and command-line tools using existing language conventions. Use for behavior or API changes without a more specific domain workflow. | 62 | 320 | comprehensive, full-stack, gavin, standard
-[code-review](../skills/code-review/SKILL.md) | Review a pull request, patch or project for concrete regressions, unsafe behavior and missing tests. Use for an assessment or final self-review. Keep edits separate unless requested. | 56 | 316 | comprehensive, frontend, full-stack, gavin, standard, student
+[code-review](../skills/code-review/SKILL.md) | Assess a patch, PR or project for regressions, unsafe behavior and test gaps. Report concrete findings. Edit only if requested. | 42 | 316 | comprehensive, frontend, full-stack, gavin, standard, student
 [documentation](../skills/documentation/SKILL.md) | Create, consolidate or audit README files, technical guides, runbooks, API examples and architecture records. Use for documentation quality and freshness. Route session state to handover. | 58 | 310 | comprehensive, full-stack, gavin, standard
-[quality-assurance](../skills/quality-assurance/SKILL.md) | Plan risk-based verification, add regression coverage, investigate flaky checks or validate a release against acceptance criteria. Skip formal test planning for incidental text edits. | 58 | 307 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[implementation-planning](../skills/implementation-planning/SKILL.md) | Convert ambiguous features, PRDs or multi-step changes into testable delivery plans. Use for scope, sequencing, estimates or feasibility questions. Skip isolated edits with an obvious check. | 61 | 305 | comprehensive, full-stack, gavin, standard, student
 [student-workflow](../skills/student-workflow/SKILL.md) | Guide a learning task, limited usage budget or overwhelming development goal through small reproducible steps. Use for explicit coaching or focus support. Skip unsolicited tutorials. | 57 | 302 | comprehensive, gavin, student
-[milestone-checkpoint](../skills/milestone-checkpoint/SKILL.md) | Checkpoint, save progress, record milestone, update progress or save current state during ongoing development. Use before compaction or after significant work or a blocker. Reserve session closure for handover. | 65 | 297 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
-[tool-efficiency](../skills/tool-efficiency/SKILL.md) | Select tools and stop redundant retries in expensive, noisy or multi-step investigations. Use to streamline commands, large outputs, repeated builds or unavailable integrations. | 56 | 291 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
+[milestone-checkpoint](../skills/milestone-checkpoint/SKILL.md) | Checkpoint progress during ongoing development or before compaction. Record a milestone and next action. Use handover for session closure. | 47 | 297 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
 [skill-maintenance](../skills/skill-maintenance/SKILL.md) | Only on explicit request to maintain Gavin Agent Skills, assess upstream changes, duplication, compatibility, discovery cost or proposals for reusable skills. | 51 | 277 | comprehensive
-[engineering-principles](../skills/engineering-principles/SKILL.md) | Resolve ambiguous implementation scope or conflicting constraints before changing behavior. Use for consequential trade-offs and disputed requirements, skip obvious mechanical edits. | 59 | 266 | backend, cloud, comprehensive, devops, frontend, full-stack, gavin, minimal, standard, student
 
 ## Illustrative incremental loads
 
-- systematic-debugging adds about 349 body tokens.
-- implementation-planning frontend quality-assurance adds about 1083 body tokens.
+- systematic-debugging adds about 446 body tokens.
+- implementation-planning frontend quality-assurance adds about 1178 body tokens.
 - session-resume adds about 367 body tokens.
-- cloud-engineering infrastructure compliance-review adds about 1121 body tokens.
+- cloud-engineering infrastructure compliance-review adds about 1283 body tokens.
 - Repository AGENTS.md ≈ 106 tokens, blank handover ≈ 151. Filled notes vary.
 - No repeated entry-point paragraphs of at least 120 characters detected. Semantic overlap requires review.

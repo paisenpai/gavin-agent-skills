@@ -1,6 +1,6 @@
 ---
 name: agentic-development
-description: Coordinate autonomous implementation across modules, milestones or concurrent contributors. Use when ownership, integration or recovery across steps matters. Skip routine single-file changes.
+description: Coordinate implementation across modules, milestones or concurrent writers. Use for dependency and recovery decisions. Skip routine local edits.
 ---
 
 # Agentic development
@@ -13,3 +13,5 @@ Start from the requested behavior and its verification command. Read local instr
 - When a fix fails, record the observation that invalidated it. Change the hypothesis or isolate a smaller case. If blocked, preserve a reproduction, state what is missing and continue independent work.
 
 At each usable milestone record changed behavior, commands and outcomes, remaining risks and next action. For consequential changes seek an independent check when available. Verify the integrated result against the original request before reporting completion.
+
+When dependencies, shared files or additional writers complicate execution, use [coordination decisions](references/coordination.md). For routine work, keep ownership local and verify the result directly.

@@ -1,6 +1,6 @@
 ---
 name: milestone-checkpoint
-description: Checkpoint, save progress, record milestone, update progress or save current state during ongoing development. Use before compaction or after significant work or a blocker. Reserve session closure for handover.
+description: Checkpoint progress during ongoing development or before compaction. Record a milestone and next action. Use handover for session closure.
 ---
 # Record a small recovery point
 

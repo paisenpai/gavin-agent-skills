@@ -13,3 +13,8 @@ Define a user-visible target and correctness guard. Record workload, data size, 
 4. Alternate comparable baseline and candidate runs. Verify output equality and error rate. Report absolute values, relative change, variation, sample count and reproduction command. If variation obscures the difference, describe the result as inconclusive.
 
 Retain justified changes and add a regression check with headroom for normal variance. Explain unmeasured trade-offs and rollback criteria.
+
+## Read only as needed
+
+- For a before-and-after claim use [benchmark design and reporting](references/benchmark.md).
+- For bottleneck isolation or cache proposals use [profiling experiments](references/profiling.md).

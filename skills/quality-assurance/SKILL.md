@@ -1,6 +1,6 @@
 ---
 name: quality-assurance
-description: Plan risk-based verification, add regression coverage, investigate flaky checks or validate a release against acceptance criteria. Skip formal test planning for incidental text edits.
+description: Choose tests, add regression coverage or verify releases against acceptance criteria. Use debugging for an unexplained failure. Skip text edits.
 ---
 
 # quality assurance
@@ -14,3 +14,5 @@ For UI changes exercise keyboard, accessible names, viewport extremes and visual
 Repeat flakes with recorded seeds, order and isolation. Investigate shared state before quarantining. Never relax assertions to get green. If a run is blocked, use the closest meaningful check and state its limits.
 
 Return passed, failed and unrun checks with commands, environments, counts and remaining risk.
+
+When the test layer is unclear, a flake persists or verification cost is significant, use [risk-based selection](references/selection.md).

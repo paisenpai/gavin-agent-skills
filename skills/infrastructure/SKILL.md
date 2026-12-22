@@ -13,3 +13,8 @@ Identify target environment, account, region, host or cluster context, state own
 - For Linux services verify process identity, port binding, reverse proxy headers, TLS renewal and log rotation. Test configuration before reload and retain a recovery access path.
 
 During incidents preserve redacted timeline evidence, stabilize service with the smallest reversible mitigation and verify from the user path. Confirm error rate, latency, saturation and data integrity. Record a runbook with trigger, owner, safe actions, rollback, tested restore and escalation thresholds.
+
+## Read only as needed
+
+- For container images or Compose services use [build and runtime checks](references/containers.md).
+- For infrastructure changes use [plan and rollout review](references/rollout.md).

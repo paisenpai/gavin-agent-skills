@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review a pull request, patch or project for concrete regressions, unsafe behavior and missing tests. Use for an assessment or final self-review. Keep edits separate unless requested.
+description: Assess a patch, PR or project for regressions, unsafe behavior and test gaps. Report concrete findings. Edit only if requested.
 ---
 
 # Code review

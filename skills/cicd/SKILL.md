@@ -3,7 +3,7 @@ name: cicd
 description: Create or improve CI pipelines, release automation and deployment gates in GitHub Actions, GitLab CI or equivalent systems. Use for automated delivery changes. Skip one-off local checks.
 ---
 
-# Cicd
+# CI/CD
 
 Inventory triggers, runner trust, existing required checks, build commands and destination environments. Trace which code and inputs each job executes and what credentials it receives.
 
@@ -14,3 +14,8 @@ Inventory triggers, runner trust, existing required checks, build commands and d
 5. Validate syntax and event selection with existing tools. Exercise a failing change and a clean build. Distinguish local checks from observed hosted runs. Report permissions added and release steps still untested.
 
 For Actions check the [secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) against the selected runner and event.
+
+## Read only as needed
+
+- For failed builds or release design use [pipeline diagnosis and promotion](references/pipeline.md).
+- For a dependency-free Python project on a trusted GitLab runner with Python installed adapt the [unittest job](templates/gitlab-unittest.yml). This standalone JSON document is valid YAML. Merge its job mapping into existing pipelines after checking [GitLab syntax](https://docs.gitlab.com/ci/yaml/) and lint the merged configuration.

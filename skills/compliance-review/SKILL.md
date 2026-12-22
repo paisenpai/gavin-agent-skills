@@ -13,3 +13,8 @@ Identify systems, environments, data classes, jurisdictions, contracts and asses
 4. For each gap record requirement, observed evidence, impact, owner, remediation and a repeatable verification. Mark unknown applicability and missing evidence separately. Escalate interpretations to qualified reviewers.
 
 Use the [scope guide](references/scope.md) to select sources. Report limitations and residual risk. Automated checks alone cannot establish compliance or certification.
+
+## Read only as needed
+
+- For software assurance or licensing use [defensive control sampling](references/controls.md).
+- For privacy, assurance evidence or incident exercises use [data and incident records](references/evidence.md).

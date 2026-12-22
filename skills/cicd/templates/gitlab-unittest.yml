@@ -1,0 +1,10 @@
+{
+  "python-unit": {
+    "stage": "test",
+    "interruptible": true,
+    "script": [
+      "python --version",
+      "python -m unittest discover -s tests"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: frontend
-description: Build or revise interfaces, forms, responsive layouts and component behavior. Use for visual, accessibility and browser interaction work. Skip API-only changes.
+description: Design or implement screens, forms, visual hierarchy, accessibility and responsive interactions. Skip API-only work and copy edits.
 ---
 
 # Frontend

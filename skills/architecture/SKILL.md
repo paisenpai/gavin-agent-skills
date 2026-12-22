@@ -12,3 +12,8 @@ description: Evaluate system boundaries, scaling needs, architectural migrations
 5. Record a short decision with context, options, trade-offs, selected approach, residual debt and revisit trigger. For migrations include coexistence, traffic cutover, monitoring and a rollback point.
 
 Validate the proposal against the original constraints and the hardest failure scenario. Flag estimates that still require measurement.
+
+## Read only as needed
+
+- For a proposed service split use [module and service boundaries](references/boundaries.md).
+- For scaling or migration use [capacity and failure review](references/failure.md).

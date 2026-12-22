@@ -1,6 +1,6 @@
 ---
 name: session-handover
-description: Handover, end session, save session, save development progress or prepare for another agent. Produce a durable project recovery note. Use checkpoint for brief mid-task saves.
+description: Handover at session end or prepare project notes for another agent. Use checkpoint for a brief mid-task save.
 ---
 # Close a session
 
