@@ -1,6 +1,6 @@
 ---
 name: engineering-principles
-description: Resolve conflicting constraints or consequential assumptions before editing. Skip clear mechanical changes and full delivery plans.
+description: Resolve contradictory requirements, compatibility boundaries and risky assumptions. Skip routine edits and detailed delivery plans.
 ---
 
 # engineering principles

@@ -22,16 +22,16 @@ Review the preview first. The default creates copies under your home directory. 
 
 Profile | Best fit | Approximate discovery tokens
 ---|---|---:
-minimal | Debugging, verification and ongoing session notes | 368
-standard | Recommended for everyday work including initialization, UI, APIs, databases and review | 889
-gavin | Standard plus cost-aware coaching, cloud, CI and compliance | 1,101
-student | Local-first learning, cost awareness and portable project setup | 668
-frontend / backend | Specialist application work | 571 / 711
-full-stack | Application, delivery and architecture | 1,162
-cloud / devops | Infrastructure, costs and release operations | 713 / 822
-comprehensive | All workflows including explicit library maintenance | 1,450
+minimal | Debugging, verification and ongoing session notes | 369
+standard | Recommended for everyday work including initialization, UI, APIs, databases and review | 888
+gavin | Standard plus cost-aware coaching, cloud, CI and compliance | 1,098
+student | Local-first learning, cost awareness and portable project setup | 667
+frontend / backend | Specialist application work | 572 / 712
+full-stack | Application, delivery and architecture | 1,159
+cloud / devops | Infrastructure, costs and release operations | 712 / 821
+comprehensive | All workflows including explicit library maintenance | 1,447
 
-Estimates use four UTF-8 bytes per token. Discovery, one active body and optional references have separate costs. The [catalog](docs/SKILL_CATALOG.md) lists membership, triggers, dependencies and examples. Recommendations reflect coverage and estimated cost. [Behavioral comparisons](benchmarks/README.md) are pending.
+Estimates use four UTF-8 bytes per token. Discovery, one active body and optional references have separate costs. The [catalog](docs/SKILL_CATALOG.md) lists membership, triggers, dependencies and examples. Recommendations reflect coverage and estimated cost. See the [204 live trials](docs/V0.2_LIVE.md) for observed scores, usage and limitations.
 
 For an existing managed set, preview replacement with `python scripts/profile.py switch gavin --dry-run`. Switching affects every client reading that folder. See [exact verification and extras](docs/INSTALLATION.md).
 

@@ -1,8 +1,8 @@
 # Implementation status for 0.2.0
 
-Local review branch codex/v0.2.0 retains the [runtime audit](RUNTIME_AUDIT.md) fixes. [Current evidence](V0.2_PROGRESS.md) covers 28 skills, ten profiles, transactional switching and scoped project preferences. The Windows suite passed 36 tests with one symlink privilege skip. Seven continuity tests passed under both nested Git layouts.
+Local review branch codex/v0.2.0 retains the [runtime audit](RUNTIME_AUDIT.md) fixes. [Current evidence](V0.2_PROGRESS.md) covers 28 skills, ten profiles, transactional switching and scoped project preferences. The Windows suite passed 37 tests after the live follow-up with one symlink privilege skip. Seven continuity tests passed under both nested Git layouts.
 
-[Benchmark fixtures](V0.2_BENCHMARKS.md) are validated offline. [Live smoke results](V0.2_SMOKE.md) show exact discovery and inconsistent automatic activation. Broader comparative trials, Linux and macOS, hosted CI and online bootstrap remain open. See [handover](HANDOVER.md) before continuing.
+[Benchmark fixtures](V0.2_BENCHMARKS.md) are validated offline. [Live smoke results](V0.2_SMOKE.md) show exact discovery and inconsistent automatic activation. [Full evaluation](V0.2_LIVE.md) covers 204 CLI trials and targeted retests. Linux and macOS, hosted CI and online bootstrap remain open. See [handover](HANDOVER.md) before continuing.
 
 ## Historical status for 0.1.0
 

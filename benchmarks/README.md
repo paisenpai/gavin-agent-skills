@@ -1,6 +1,6 @@
-# Offline behavioral comparison
+# Behavioral evaluation
 
-See [nine live CLI trials and diagnostic reruns](../docs/V0.2_SMOKE.md). This evaluator itself makes no network or model calls. A command requesting a skill can fail. Verify the exit status and content before counting a read. Record uncertain loads as unknown and describe attempts separately.
+See [204 live trials](../docs/V0.2_LIVE.md) and [nine live CLI trials and diagnostic reruns](../docs/V0.2_SMOKE.md). This evaluator itself makes no network or model calls. A command requesting a skill can fail. Verify the exit status and content before counting a read. Record uncertain loads as unknown and describe attempts separately.
 
 Use Python 3.9+ from repository root. Substitute an exact model build and settings before collecting observations. Save run sheets outside the repository.
 

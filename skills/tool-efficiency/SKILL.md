@@ -11,6 +11,6 @@ Before starting a process check existing servers, ports, caches and build inputs
 
 For a missing integration, try a permitted read-only export or local equivalent and describe any loss of freshness. Distinguish transient failures from invalid inputs and permission boundaries. Retry a transient read with a bound. After uncertain writes, inspect state before repeating. Stop identical failures and change one variable or escalate the precise blocker.
 
-Verify the intended effect independently. Record the shortest reproducible command and what remains unknown.
+Check both scope and intended effect. For text changes, read the changed wording in context once and confirm it conveys the requested meaning. Record the shortest reproducible command and what remains unknown.
 
 For large builds, compare source, lockfile, compiler options and runtime against the last verified run. Start with the failing target, expand to its dependents when shared code changes, then run required release checks. Reuse packages only after confirming their inputs. For noisy commands capture output once, retain the producer exit code, count errors and show the first relevant block. A successful filter does not prove the command passed.

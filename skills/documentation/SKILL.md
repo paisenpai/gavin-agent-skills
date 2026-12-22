@@ -1,6 +1,6 @@
 ---
 name: documentation
-description: Create, consolidate or audit README files, technical guides, runbooks, API examples and architecture records. Use for documentation quality and freshness. Route session state to handover.
+description: Write or audit README files, technical guides, runbooks, API examples and architecture records. Route session state to handover. Skip isolated translations and vocabulary questions.
 ---
 
 # Documentation

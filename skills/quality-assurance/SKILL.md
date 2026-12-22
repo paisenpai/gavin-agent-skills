@@ -1,6 +1,6 @@
 ---
 name: quality-assurance
-description: Plan tests, add coverage or verify releases. For a bug fix with regression tests, start with systematic-debugging. Skip mechanical text edits.
+description: Plan tests, coverage and release checks. For bug fixes with tests start with systematic-debugging. Skip terminology and mechanical edits.
 ---
 
 # quality assurance

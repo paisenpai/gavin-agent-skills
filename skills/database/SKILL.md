@@ -1,6 +1,6 @@
 ---
 name: database
-description: Design schemas, optimize queries, evolve storage or build repeatable imports and exports. Use for integrity, migrations and data recovery. Skip ordinary endpoint wiring.
+description: Design schemas, optimize queries, migrate or recover data, and build repeatable imports or exports. Skip ordinary endpoint wiring and language-only requests about words.
 ---
 
 # Database

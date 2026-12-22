@@ -1,6 +1,6 @@
 ---
 name: cloud-engineering
-description: Select hosting, plan a deployment or compare cloud costs and portability. Skip changes limited to pipeline or infrastructure syntax.
+description: Select hosting, compare providers under a cost ceiling or plan deployments. Skip isolated pipeline and infrastructure syntax.
 ---
 
 # Cloud engineering
