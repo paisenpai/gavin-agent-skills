@@ -1,3 +1,4 @@
+from fixtures_home import TARGET
 import hashlib
 import json
 import subprocess
@@ -7,7 +8,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = TARGET
 
 
 class Bootstrap(unittest.TestCase):

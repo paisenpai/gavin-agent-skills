@@ -1,3 +1,4 @@
+from fixtures_home import TARGET
 import io
 import os
 import sys
@@ -7,7 +8,7 @@ from contextlib import redirect_stdout, redirect_stderr
 from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(0, str(TARGET / "scripts"))
 import install
 import library
 

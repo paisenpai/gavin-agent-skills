@@ -44,3 +44,5 @@ Global follow-up — [Subscription migration and discovery checks](USAGE_PROFILE
 
 - [x] Verified remote dev backup at ab689f8. Classified all 152 files and 28 skills.
 - [ ] Validate isolated release, publish and verify both branches.
+
+- [x] Build the approved tree in a disposable index. Validate the actual archive and run external runtime tests.

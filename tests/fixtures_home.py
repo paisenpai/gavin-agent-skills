@@ -4,6 +4,9 @@ from pathlib import Path
 import tempfile
 
 
+TARGET = Path(os.environ.get("SKILLS_TEST_CHECKOUT", Path(__file__).resolve().parents[1]))
+
+
 def scratch(prefix="skills test "):
     checkout = Path(__file__).resolve().parents[1]
     candidates = [Path(tempfile.gettempdir())]

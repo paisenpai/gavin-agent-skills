@@ -3,6 +3,7 @@ import hashlib
 import subprocess
 import zipfile
 
+from production import production_tree, verify_files
 from library import ROOT, VERSION
 
 
@@ -17,7 +18,8 @@ def build():
     out = ROOT / "dist"
     out.mkdir(exist_ok=True)
     path = out / (prefix + ".zip")
-    git("archive", "--format=zip", "--prefix=" + prefix + "/", "-o", str(path), rev)
+    git("archive", "--format=zip", "--prefix=" + prefix + "/", "-o", str(path), production_tree(rev))
+    verify_files(path)
     with zipfile.ZipFile(path) as archive:
         if archive.testzip() or prefix + "/README.md" not in archive.namelist():
             raise SystemExit("Invalid archive")

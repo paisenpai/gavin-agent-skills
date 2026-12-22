@@ -9,18 +9,15 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+from production import verify_files
 from library import PATHS, ROOT, VERSION, profile
 
 
 def exercise(archive, digest, base, previous=None):
+    verify_files(archive)
     with zipfile.ZipFile(archive) as build:
         build.extractall(base)
     runner = base / archive.stem
-    prompt = Path("docs/MASTER_PROMPT.md")
-    assert (runner / prompt).read_bytes() == (ROOT / prompt).read_bytes()
-    for source in (ROOT / "skills").rglob("*"):
-        if source.is_file() and "__pycache__" not in source.parts:
-            assert (runner / source.relative_to(ROOT)).read_bytes() == source.read_bytes(), source
     home = base / "home"
     project = base / "app"
     home.mkdir()
@@ -34,9 +31,18 @@ def exercise(archive, digest, base, previous=None):
             raise RuntimeError(process.stderr)
         return process.stdout
 
-    run("scripts/validate.py")
-    run("benchmarks/evaluate.py", "validate")
-    run("-m", "unittest", "discover", "-s", "tests")
+    env.update(SKILLS_TEST_CHECKOUT=str(runner), PYTHONPATH=str(ROOT / "tests"),
+               PYTHONDONTWRITEBYTECODE="1")
+    run("-m", "unittest", "test_install", "test_profiles", "test_bootstrap",
+        "test_continuity", "test_global_routing")
+    env.pop("PYTHONPATH")
+    env.pop("SKILLS_TEST_CHECKOUT")
+    run("scripts/global_routing.py", "--apply")
+    run("scripts/global_routing.py", "--apply")
+    assert (home / ".codex/AGENTS.md").read_bytes().count(b"<!-- skill-routing -->") == 1
+    check = subprocess.run([sys.executable, "skills/project-init/scripts/initialize.py",
+                            ".", "--dry-run"], cwd=runner, env=env, capture_output=True)
+    assert check.returncode and b"central library" in check.stderr + check.stdout
     if previous:
         # Only execute the reviewed historical ZIP, never a user-supplied arbitrary installer.
         expected = "92c4472fce1feb8c711d4e21829e5642a39322c98c1a1bc52559d08cb4cb514f"

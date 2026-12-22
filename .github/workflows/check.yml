@@ -3,7 +3,7 @@ on:
   pull_request:
   workflow_dispatch:
   push:
-    tags: ['v*']
+    branches: [dev]
 permissions:
   contents: read
 jobs:
@@ -27,6 +27,8 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 scripts/validate.py
       - run: python -X utf8 -m unittest discover -s tests -v
+      - run: python scripts/release.py
+      - run: python scripts/smoke_release.py
   archive:
     if: github.event_name != 'pull_request'
     needs: verify

@@ -1,7 +1,7 @@
 name: Upstream review
 on:
   workflow_dispatch:
-  # To opt in, uncomment both lines on the default branch.
+  # Run maintenance locally on dev. Manual dispatch requires a default-branch workflow.
   # schedule:
   #   - cron: '17 4 1 * *'
 permissions:

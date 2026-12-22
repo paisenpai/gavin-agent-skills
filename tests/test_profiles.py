@@ -1,3 +1,4 @@
+from fixtures_home import TARGET
 import io
 import os
 import subprocess
@@ -9,7 +10,7 @@ from unittest.mock import patch
 
 from fixtures_home import scratch
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = TARGET
 sys.path.insert(0, str(ROOT / "scripts"))
 import install
 from library import profile, SKILLS

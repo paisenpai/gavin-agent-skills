@@ -1,10 +1,11 @@
+from fixtures_home import TARGET
 import subprocess
 import sys
 from fixtures_home import scratch
 import unittest
 from pathlib import Path
 
-SKILLS = Path(__file__).resolve().parents[1] / "skills"
+SKILLS = TARGET / "skills"
 INIT = SKILLS / "project-init/scripts/initialize.py"
 CHECK = SKILLS / "session-resume/scripts/inspect_state.py"
 TEMPLATE = SKILLS / "session-handover/templates/HANDOVER.md"

@@ -1,3 +1,4 @@
+from fixtures_home import TARGET
 import io
 import sys
 import unittest
@@ -5,7 +6,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+sys.path.insert(0, str(TARGET / "scripts"))
 import global_routing as routing
 
 

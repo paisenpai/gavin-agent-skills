@@ -41,7 +41,8 @@ def initialize(project, mode="minimal", dry_run=False, package_root=False, prefe
     nested = False
     for parent in (root, *root.parents):
         if ((parent / "skills/project-init/SKILL.md").exists()
-                and (parent / "docs/MASTER_PROMPT.md").exists()):
+                and ((parent / "docs/MASTER_PROMPT.md").exists()
+                     or (parent / "scripts/install.py").is_file())):
             raise ValueError("Refusing to scaffold inside the central library")
         if parent != root and (parent / ".git").exists():
             nested = True
