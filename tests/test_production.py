@@ -7,9 +7,25 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from production import ROOT, manifest, verify_files
 from release import write_archive
+from validate import links
 
 
 class Production(unittest.TestCase):
+    def test_links_resolve_both_sides_of_boundary(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            package = root / "skill"
+            package.mkdir()
+            guide = package / "SKILL.md"
+            (root / "outside.md").touch()
+            (package / "inside.md").touch()
+            alias = package / ".." / "skill"
+            guide.write_text("[guide](inside.md)")
+            links(guide, alias)
+            guide.write_text("[escape](../outside.md)")
+            with self.assertRaises(ValueError):
+                links(guide, alias)
+
     def test_release_uses_exact_committed_bytes(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "test.zip"

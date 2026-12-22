@@ -51,3 +51,5 @@ Global follow-up — [Subscription migration and discovery checks](USAGE_PROFILE
 ## CI portability
 
 - [x] Pin the legacy interpreter runner and exercise byte-for-byte packaging twice. Check the dev push in GitHub Actions before treating hosted validation as complete.
+
+- [x] Reproduced the runner path alias rejection locally. Added coverage for a valid internal link and a real escape.

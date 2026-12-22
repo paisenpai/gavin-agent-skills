@@ -30,6 +30,8 @@ def metadata(text, name):
 
 
 def links(path, boundary):
+    # Temp paths may use /var symlinks or Windows short names.
+    boundary = boundary.resolve(strict=True)
     for target in re.findall(r"\]\(([^)]+)\)", read(path)):
         if target.startswith(("https://", "http://", "#")):
             continue

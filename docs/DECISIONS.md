@@ -32,3 +32,5 @@ Use an exact production.txt allowlist. Keep history intact and promote a reviewe
 ## CI portability
 
 Use Ubuntu 24.04 for the available Python 3.9 binary. ZIP creation reads the same approved entries as promotion, with raw Git blobs, UTC commit time and fixed file modes. Only branch promotion needs Git object writes.
+
+Resolve the package boundary as well as the destination before testing containment. macOS temporary paths can cross /var and Windows runners can use short directory aliases. Keep rejecting paths outside the resolved package.
