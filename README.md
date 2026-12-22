@@ -11,8 +11,8 @@
 Extract the reviewed release ZIP or clone [the repository](https://github.com/paisenpai/gavin-agent-skills). Open a terminal in the extracted directory. Use Python 3.9+ with the standard library. On macOS or Linux use python3 if needed. Git is required for history checks and packaging.
 
 ```sh
-python scripts/install.py --agent codex --profile standard --global --dry-run
-python scripts/install.py --agent codex --profile standard --global
+python scripts/install.py --agent codex --profile free --global --dry-run
+python scripts/install.py --agent codex --profile free --global
 python scripts/doctor.py --agent codex
 ```
 
@@ -22,18 +22,14 @@ Review the preview first. The default creates copies under your home directory. 
 
 Profile | Best fit | Approximate discovery tokens
 ---|---|---:
-minimal | Debugging, verification and ongoing session notes | 369
-standard | Recommended for everyday work including initialization, UI, APIs, databases and review | 888
-gavin | Standard plus cost-aware coaching, cloud, CI and compliance | 1,098
-student | Local-first learning, cost awareness and portable project setup | 667
-frontend / backend | Specialist application work | 572 / 712
-full-stack | Application, delivery and architecture | 1,159
-cloud / devops | Infrastructure, costs and release operations | 712 / 821
-comprehensive | All workflows including explicit library maintenance | 1,447
+free | Free tier (default). Nine skills for debugging, verification, project setup and continuity | 432
+subscription | Paid usage. All nine plus twelve specialists including frontend, APIs, databases, cloud and CI | 1,047
+
+These presets guide skill discovery. Neither changes your account, enforces quotas or requires a particular plan. For the tested routing behavior, follow the [Gavin project setup](docs/GAVIN_WORKFLOW.md).
 
 Estimates use four UTF-8 bytes per token. Discovery, one active body and optional references have separate costs. The [catalog](docs/SKILL_CATALOG.md) lists membership, triggers, dependencies and examples. Recommendations reflect coverage and estimated cost. See the [204 live trials](docs/V0.2_LIVE.md) for observed scores, usage and limitations.
 
-For an existing managed set, preview replacement with `python scripts/profile.py switch gavin --dry-run`. Switching affects every client reading that folder. See [exact verification and extras](docs/INSTALLATION.md).
+For an existing managed set, preview replacement with `python scripts/profile.py switch subscription --dry-run`. Switching affects every client reading that folder. See [exact verification and extras](docs/INSTALLATION.md).
 
 ## Client support
 

@@ -1,52 +1,56 @@
-# Gavin's development workflow
+# Choose a usage profile
 
-Use one reviewed central checkout on each machine. Run commands from that folder with Python 3.9+ and Git. The Gavin profile combines Standard's 18 skills with cloud-engineering, cicd, compliance-review and student-workflow. Installation puts instructions in discovery folders. Your coding agent decides whether to use them.
+Free is the default. Choose Subscription if you regularly work across application layers or plan cloud deployments. Both work with any account. There is no account detection, billing change or guarantee of a particular usage limit.
 
-## Install or switch
+Profile | Skills | Discovery estimate | Included work
+---|---:|---:|---
+free | 9 | 432 | Project setup, checkpoint, handover, resume, engineering decisions, debugging, testing, token and tool efficiency
+subscription | 21 | 1,047 | Free plus implementation planning, agent coordination, software development, Git, code review, documentation, frontend, backend, database, cloud, CI/CD and compliance
 
-For a first installation use the following commands. Confirm that the preview contains only expected locations. Replace codex with all to include the separate Claude Code directory.
+The earlier ten profiles combined roles with usage preferences. Subscription carries forward Gavin except for optional coaching. Use `--extra student-workflow` on switch to restore that coverage. Other [optional specialists](SKILL_CATALOG.md) work the same way.
+
+## Existing installation
+
+Run from the reviewed checkout. Older Standard copies can appear as custom. Inspect additions and removals before switching. Include any extras to retain. This affects agents sharing the same directory. Unrelated unmanaged skills stay in place.
 
 ```sh
-python scripts/install.py --profile gavin --agent codex --global --dry-run
-python scripts/install.py --profile gavin --agent codex --global
-python scripts/doctor.py --profile gavin --agent codex --exact
-```
-
-For an existing installation inspect the current set first. Ordinary installs add skills. Switching removes managed skills outside the requested selection. Unmanaged skills stay put. A modified managed file stops the switch. Review changes before retrying.
-
-```sh
-python scripts/profile.py list
 python scripts/profile.py current --agent codex
-python scripts/profile.py compare standard gavin
-python scripts/profile.py switch gavin --agent codex --dry-run
-python scripts/profile.py switch gavin --agent codex
-python scripts/check_codex.py --profile gavin
+python scripts/profile.py compare free subscription
+python scripts/profile.py switch subscription --agent codex --dry-run
+python scripts/profile.py switch subscription --agent codex
+python scripts/doctor.py --agent codex --profile subscription --exact
 ```
 
-Replace gavin with student or standard in the switch command to return to those sets. To retain a personal addition include it in each switch, for example `python scripts/profile.py switch gavin --extra performance`. Verify with `python scripts/doctor.py --profile gavin --skill performance --exact`. The result appears as custom unless another profile matches exactly. New packages default to copies. Use --mode junction on compatible Windows installations or --mode link for a consistent linked set. Existing links follow edits in the central checkout immediately. For copies, review a new revision there, run `python scripts/update.py --dry-run` then `python scripts/update.py` with the same agent. Switch again if membership changed.
+Use free instead for lower overhead. For a first installation see the [quick start](../README.md). Old manifests remain available for benchmark replay only. Update the selector when preparing a new cloud lock and pin the corresponding archive digest.
 
-Codex, Copilot, Gemini CLI, Antigravity, Cursor and OpenCode share .agents/skills. A switch affects all clients reading that path. Claude Code uses .claude/skills. To change both pass --agent all. Prefer one scope per skill and avoid copying your whole library into projects.
+## Optional Gavin project routing
 
-## Concise by default
+For a new application run the following from the library against the existing application directory.
 
-For a new project you can opt in with `python skills/project-init/scripts/initialize.py "../My App" --preferences gavin --dry-run`. Remove --dry-run to scaffold the existing application folder. Preferences apply only to a newly created AGENTS.md. The helper never overwrites an existing file. Confirm that the target client reads the instructions and ask the agent to fill in project facts.
+```sh
+python skills/project-init/scripts/initialize.py "../My App" --preferences gavin --dry-run
+python skills/project-init/scripts/initialize.py "../My App" --preferences gavin
+```
 
-Use this optional instruction in a project you control or paste it in a new session. Merge it into existing instructions only where compatible. Nothing here changes global settings or model parameters.
+This creates missing project memory and adds the following guidance only when creating AGENTS.md. If the project already has instructions, review and merge the paragraph manually where appropriate. The preference is independent of installation. Start a new session in the application.
 
-> Work directly on the smallest useful change. Default to concise updates. Preserve existing conventions and unrelated work. Use reversible assumptions for routine choices. Ask when a consequential choice is unresolved. Challenge unsound assumptions with evidence. Prefer suitable free tools, consider running costs, verify the outcome and keep project notes current. Explain on request.
+> Use concise progress. Verify changes. For word meanings, abbreviations, grammar or translation answer directly without tools or skills. Otherwise read the installed lead first: competing requirements or compatibility decisions -> engineering-principles; hosting costs or providers -> cloud-engineering; bug fixes -> systematic-debugging.
 
-Use Standard for outcome and limits, Concise for brief updates, Teaching for a worked example, Detailed for alternatives and Compressed for a terse status. State the mode in chat. Preserve technical evidence, security warnings and readable source in every mode.
+## Targeted Windows Codex trials
 
-## Work inside the application
+The [previous retests](V0.2_LIVE.md) showed that similar subjects competed for the lead and that language-only requests triggered file reads. Descriptions alone did not reliably settle these cases. The optional project guidance puts those decisions before any read. Discovery plus this preference is approximately 1,132 tokens versus the former Gavin estimate of 1,178. This comparison excludes shared project boilerplate and uses the four-byte estimate. Measured inputs below include tools and cached context.
 
-These are example chat requests. They depend on the model and its permissions.
+Prompt | First successful read | CLI input tokens
+---|---|---:
+engineering-principles-1 | engineering-principles | 33,093
+cloud-engineering-1 | cloud-engineering | 58,630
+quality-assurance-3 | None | 10,635
+database-3 | None | 10,636
+session-handover-3 | None | 10,654
+Fresh audit retention conflict | engineering-principles | 32,951
+Fresh static club hosting budget | cloud-engineering | 58,153
+Fresh French database translation | None | 10,650
 
-- “Initialize project” establishes project-specific knowledge. For a monorepo, name the intended package explicitly.
-- “Resume” checks the active branch, current changes and next verified step. When switching agents open the same application revision and ask the new agent to locate the handover.
-- “Checkpoint” records the current milestone. “Handover” prepares the next session. “Handover, commit and push” also requests authorized publication of relevant changes.
-- “Review my implementation”, “Debug this systematically”, “Optimize this implementation for cost” and “Audit my project documentation” select different workflows.
-- “Switch my installed skills to the Gavin profile” requests the same operation as the switch command. Confirm the target scope and review the preview.
+The first five use the unchanged [routing prompts](../benchmarks/routing.json). Each trial used a fresh temporary Git repository, Subscription installed locally, Gavin project initialization, native discovery of exactly 21 enabled custom paths and an ephemeral read-only Codex session. The requested model was gpt-6.3-astra at low effort. Global custom paths were disabled per process. The four language tasks issued no shell commands. Both hosting trials attempted external verification that failed under network restrictions. No current pricing claims are verified.
 
-For a missing skill check the path, profile, effective workspace and client settings. Reload a trusted workspace and name the skill directly. Use [compatibility checks](COMPATIBILITY.md) to separate file presence from client discovery. A hosted environment needs [its own pinned bootstrap](CLOUD.md). On a new machine install the reviewed version again and transfer project history separately. Avoid copying credentials and machine-specific manifests.
-
-Only for central library work, explicitly request skill-maintenance from the comprehensive profile or read its [workflow](../skills/skill-maintenance/SKILL.md). Follow [contributing](../CONTRIBUTING.md) for validation, evaluation and releases.
+All eight matched the expected route. These observations cover the combined setup. They do not establish causation, bare-profile selection, or guaranteed behavior across clients. Changes in both project guidance and membership prevent a direct comparison with the older Comprehensive run. SHA-256 and inventories matched for 47 monitored global files.

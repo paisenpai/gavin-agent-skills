@@ -33,3 +33,5 @@ Phase | Task and acceptance | Depends on | Status | Evidence or remaining work
 ## Enhancement
 
 Track current work in the [v0.2 checklist](V0.2_PROGRESS.md). This table retains the v0.1 baseline.
+
+Current follow-up — [two usage profiles and targeted routing checks](GAVIN_WORKFLOW.md).

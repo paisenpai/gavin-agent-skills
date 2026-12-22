@@ -9,14 +9,14 @@ For substantial projects with hosting and delivery work, follow the [Gavin setup
 Download and extract a reviewed ZIP. Keep the folder somewhere permanent. Open a terminal there. Check `python --version` for Python 3.9 or newer. On Windows try py instead of python, or on Mac and Linux try python3.
 
 ```sh
-python scripts/install.py --profile standard --dry-run
-python scripts/install.py --profile standard
+python scripts/install.py --profile free --dry-run
+python scripts/install.py --profile free
 python scripts/doctor.py
 ```
 
-The first command previews changes. If it reports a conflict, read [recovery instructions](INSTALLATION.md) before installing. The second copies the workflows into your home folder. The third checks those copies. Choose student instead of standard for coaching and lower estimated discovery cost. For Claude Code add --agent claude-code to every command. You can also ask an agent on a fresh machine.
+The first command previews changes. If it reports a conflict, read [recovery instructions](INSTALLATION.md) before installing. The second copies the workflows into your home folder. The third checks those copies. Choose subscription for specialist development work. Add --skill student-workflow for coaching. For Claude Code add --agent claude-code to every command. You can also ask an agent on a fresh machine.
 
-> Install my personal development skills from https://github.com/paisenpai/gavin-agent-skills using the standard profile. Install them globally for compatible coding agents on this machine. Preserve existing user skills and verify that the installation is discoverable.
+> Install my personal development skills from https://github.com/paisenpai/gavin-agent-skills using the free profile. Install them globally for compatible coding agents on this machine. Preserve existing user skills and verify that the installation is discoverable.
 
 ## Work in your application folder
 

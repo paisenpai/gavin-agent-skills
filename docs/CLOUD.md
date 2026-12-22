@@ -11,7 +11,7 @@ Use a trusted Python 3.9+ runner in a container, Codespace, dev container, CI se
   "repository": "paisenpai/gavin-agent-skills",
   "version": "replace-with-40-lowercase-hex-commit",
   "sha256": "replace-with-64-lowercase-hex-digest",
-  "profile": "gavin",
+  "profile": "subscription",
   "additionalSkills": ["performance"],
   "excludedSkills": []
 }

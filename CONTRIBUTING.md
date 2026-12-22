@@ -6,7 +6,7 @@ Start with [recovery notes](docs/HANDOVER.md). Use skill-maintenance only for ex
 
 1. Compare the [matrix](docs/ROUTING.md) and nearest existing trigger. Extend an existing skill if ownership is the same. For a new skill create skills/lowercase-name/SKILL.md. Use the flat header below and an actionable body with inputs, decision points, constraints, recovery and an observable result. Use one plain description line starting with a letter, without colon, tab or hash. No mandatory dependencies.
 2. Link conditional material by relative Markdown path. Keep executable helpers optional, inspect them and add isolated tests. Avoid copied third-party instructions. See [attribution](THIRD_PARTY_NOTICES.md).
-3. Add the skill to an appropriate profile and ensure comprehensive inherits it. A profile is a JSON file in profiles/ named after its selector. For example `{"extends":"minimal","skills":["backend"],"exclude":["tool-efficiency"]}`. Keep inheritance acyclic. Use --skill for a personal addition without editing the library.
+3. Keep Free small. Subscription inherits Free. Leave specialized skills optional unless their additional discovery cost is justified. Use --skill for personal additions.
 4. Add matching, unrelated and adjacent tasks to [evaluation fixtures](benchmarks/tasks.json). Update activation expectations and fixture counts. Compare discovery bytes, body size, trial results and any new overlaps. Update VERSION and [changelog](CHANGELOG.md) for releases. Review affected quick-start tables.
 5. Run the checks below. Review the catalog diff, install in a temporary project, test removal, check licensing and smoke test a target client. Use [matched comparisons](benchmarks/README.md) before claiming improvement.
 
