@@ -14,7 +14,8 @@ LEGACY = ("none", "minimal", "standard", "student", "comprehensive")
 PROFILES = LEGACY + ("gavin",)
 FLAGS = ("completed", "correct", "regression", "recovery", "handover", "avoided_repeat", "verified")
 COUNTS = ("input_tokens", "output_tokens", "tool_calls", "seconds", "unnecessary_edits", "failed_attempts")
-ROUTES = ("activation", "missed", "unnecessary", "duplicate", "conflicting", "excess_context")
+ROUTES = ("activation", "lead_first", "lead_read", "abstained", "missed",
+          "unnecessary", "duplicate", "conflicting", "excess_context")
 DEFAULTS = {
     "full": (PROFILES, None),
     "smoke": (("none", "standard", "gavin"), ("function", "cloud", "trivial")),
@@ -128,6 +129,13 @@ def score(row, targets, available, routing_only):
         raise ValueError("Unavailable primary")
     if primary is not None and row["profile"] != "none":
         metrics["activation"] = int(primary == (targets[0] if targets else ""))
+        # Preserve the legacy rate while separating positive and negative trials.
+        if targets:
+            metrics["lead_first"] = metrics["activation"]
+            if trace is not None:
+                metrics["lead_read"] = int(targets[0] in trace)
+        else:
+            metrics["abstained"] = metrics["activation"]
     return metrics
 
 

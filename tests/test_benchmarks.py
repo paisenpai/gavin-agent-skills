@@ -8,6 +8,19 @@ import evaluate
 
 
 class Benchmarks(unittest.TestCase):
+    def test_positive_reads_and_abstention_are_separate(self):
+        sheet = evaluate.create("m", "s", "routing")
+        rows = {row["task"]: row for row in sheet["runs"]}
+        rows["multi"].update(observed=True, trace=["backend", "frontend"])
+        rows["frontend-1"].update(observed=True, trace=[])
+        rows["frontend-2"].update(observed=True, primary="frontend")
+        rows["frontend-3"].update(observed=True, trace=[])
+        report = evaluate.summarize(sheet)["comprehensive"]
+        self.assertEqual(report["activation"], dict(mean=0.5, n=4))
+        self.assertEqual(report["lead_first"], dict(mean=1/3, n=3))
+        self.assertEqual(report["lead_read"], dict(mean=0.5, n=2))
+        self.assertEqual(report["abstained"], dict(mean=1, n=1))
+
     def test_legacy_sheet(self):
         sheet = evaluate.create("m", "s", profiles=evaluate.LEGACY)
         del sheet["plan"]
